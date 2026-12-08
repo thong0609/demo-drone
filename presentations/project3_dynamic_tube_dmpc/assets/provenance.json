@@ -1,0 +1,55 @@
+{
+  "source": "/home/tts/Downloads/drones-10-00177-v2.pdf",
+  "sha256": "c57832f55bff516a01cb9b03812e92228ce350b620e5b97de33a40e7cfdb52a6",
+  "doi": "10.3390/drones10030177",
+  "authors": "Dai, Liao, Chen",
+  "license": "CC BY 4.0, per PDF page 1",
+  "figures": [
+    {
+      "file": "figure2_risk.png",
+      "pdf_page": 8,
+      "crop_points": [
+        165,
+        286,
+        537,
+        415
+      ],
+      "dpi": 250,
+      "figure": 2,
+      "operation": "PDF page rendered with pdftoppm; rectangular crop only; no redrawing"
+    },
+    {
+      "file": "figure3_elastic.png",
+      "pdf_page": 9,
+      "crop_points": [
+        169,
+        578,
+        337,
+        706
+      ],
+      "dpi": 250,
+      "figure": 3,
+      "operation": "PDF page rendered with pdftoppm; rectangular crop only; no redrawing"
+    },
+    {
+      "file": "figure4_local_tube.png",
+      "pdf_page": 11,
+      "crop_points": [
+        165,
+        72,
+        455,
+        223
+      ],
+      "dpi": 250,
+      "figure": 4,
+      "operation": "PDF page rendered with pdftoppm; rectangular crop only; no redrawing"
+    },
+    {
+      "file": "figure4a_global_tube.png",
+      "derived_from": "figure4_local_tube.png",
+      "operation": "Upper panel (a), rectangular crop",
+      "pdf_page": 11,
+      "figure": "4a"
+    }
+  ]
+}

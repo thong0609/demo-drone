@@ -1,0 +1,28 @@
+{
+  "pptx": "Project-III-Dynamic-Tube-DMPC-tim-hieu.pptx",
+  "pdf": "Project-III-Dynamic-Tube-DMPC-tim-hieu.pdf",
+  "slides": 14,
+  "content_slides": 12,
+  "pdf_pages": 14,
+  "notes_slides": 12,
+  "paper_figure_assets": [
+    "ppt/media/paper_figure4a_global_tube.png",
+    "ppt/media/paper_figure3_elastic.png",
+    "ppt/media/paper_figure2_risk.png",
+    "ppt/media/paper_figure4_local_tube.png"
+  ],
+  "template": "../project3_dynamic_tube_horizon/Project-III-Tube-dong-Horizon-bao-cao.pptx",
+  "template_sha256": "a6a5571f0c8c0c10fec33d417704448fd421185d76dc23ae7ff9bbcb2948dd8d",
+  "pptx_sha256": "10ee12aa4a90c58725093f771445d10b40c4f2612b7489429e226540f2066824",
+  "pdf_sha256": "11527656031c04b3bccab9e894351cc170f977b3c64aad9f975301ad1174b007",
+  "errors": [],
+  "status": "passed",
+  "render_engine": "LibreOffice",
+  "microsoft_powerpoint_checked": false,
+  "visual_review": {
+    "all_pages_reviewed": true,
+    "page_count": 14,
+    "contact_sheet": "contact-sheet.png",
+    "basis": "Rendered final exported PDF; checked cover, layout, figures and equations"
+  }
+}
