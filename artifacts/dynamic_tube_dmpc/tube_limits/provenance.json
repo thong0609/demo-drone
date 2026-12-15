@@ -1,0 +1,36 @@
+{
+ "sources": {
+  "drone_bench/algorithms/dynamic_tube_dmpc/dmpc.py": "24794220afb6dda3a15696f0ca0aebc08ba08e8166d6d322af15a9725564335b",
+  "drone_bench/algorithms/dynamic_tube_dmpc/simulation.py": "04ac2a6cf8fd06f18e54f1f3baf65583fc02d29e5fcc2246dc16550917d07413",
+  "drone_bench/algorithms/dynamic_tube_dmpc/tube.py": "2e46e5dc3f4498a59ad6a7d4b0e355d706ffd1bc70b9a06be259bea6d95e2128",
+  "drone_bench/cli/evaluate_tube_limits.py": "fe1463b3e46fd9f2dfaa7fa9b9529603a19e5aebb4eddab5bdbbfc9079d72071",
+  "drone_bench/cli/learn_bvc_activation.py": "298191cad16dc948ccfe789da48227ac9e0027abdffca03575859045bb886eec",
+  "configs/experiments/dynamic_tube_dmpc_dynamic.json": "508af7c67443618a774f925503c51d08beff4b3f8f585fcbf7136411d2a7597c",
+  "artifacts/dynamic_tube_dmpc/learned_activation/model.json": "071837e5c363bdc3739884e649f84d26f9477189893f2db9048b339f93fd3ef6"
+ },
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.10.0",
+ "limits": {
+  "none": null,
+  "full": {
+   "enabled": true,
+   "min_radius": 1.0,
+   "follow_radius": 1.5,
+   "follow_step": 0.04,
+   "recover": true
+  },
+  "curvature": {
+   "enabled": true,
+   "min_radius": 1.0
+  },
+  "follow": {
+   "enabled": true,
+   "follow_radius": 1.5,
+   "follow_step": 0.04
+  },
+  "recover": {
+   "enabled": true,
+   "recover": true
+  }
+ }
+}

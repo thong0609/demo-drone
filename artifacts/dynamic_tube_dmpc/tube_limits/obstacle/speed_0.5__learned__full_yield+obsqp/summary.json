@@ -1,0 +1,42 @@
+{
+ "completed": false,
+ "agents": 12,
+ "reached": 11,
+ "t_finish": null,
+ "steps": 750,
+ "simulated_time": 150.0,
+ "d_min_knots": 0.37117090795805946,
+ "d_min_continuous": 0.36861953755975824,
+ "s_margin_knots": -7.20727301048514,
+ "s_margin_continuous": -7.845115610060446,
+ "min_wall_clearance": -2.233810048608948,
+ "plans_leaving_tube": 71,
+ "min_agent_obstacle_surface": -0.27981445095895024,
+ "min_tube_obstacle_clearance": -0.9072070646797661,
+ "max_speed": 0.999999999519138,
+ "max_input": 3.0000000000000004,
+ "recoveries": 669.0,
+ "steps_curvature_limited": 30,
+ "steps_follow_limited": 328,
+ "qp_status": {
+  "optimal": 8235,
+  "infeasible": 765
+ },
+ "fallbacks": 765,
+ "qp_solves": 9000,
+ "solve_time": {
+  "mean": 0.05897898991111146,
+  "p95": 0.011838559999341662,
+  "max": 481.0039264999996
+ },
+ "plan_time": {
+  "mean": 0.06087377857778968,
+  "p95": 0.013874899998518217,
+  "max": 481.0073701000001
+ },
+ "wall_clock": 571.1390945000003,
+ "scenario": "speed_0.5",
+ "policy": "learned",
+ "limits": "full_yield+obsqp",
+ "run_seconds": 571.1458992000007
+}

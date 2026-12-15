@@ -21,6 +21,9 @@ class MovingDisc:
         moving = min(max(t, self.start_time), self.stop_time) - self.start_time
         return self.start + self.velocity * moving
 
+    def current_velocity(self, t):
+        return self.velocity.copy() if self.start_time <= t < self.stop_time else np.zeros(2)
+
 
 def resample(control, spacing):
     control = np.asarray(control, dtype=float)

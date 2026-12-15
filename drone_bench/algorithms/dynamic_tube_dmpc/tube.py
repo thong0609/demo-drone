@@ -73,6 +73,15 @@ def halfspaces(vertices):
     return normals, np.einsum('ij,ij->i', normals, vertices)
 
 
+def curvature(points):
+    """Discrete (Menger) curvature at interior waypoints; 0 at the ends."""
+    a, b, c = points[:-2], points[1:-1], points[2:]
+    cross = np.abs((b[:, 0] - a[:, 0]) * (c[:, 1] - a[:, 1]) - (b[:, 1] - a[:, 1]) * (c[:, 0] - a[:, 0]))
+    lengths = (np.linalg.norm(b - a, axis=1) * np.linalg.norm(c - b, axis=1) * np.linalg.norm(c - a, axis=1))
+    k = 2 * cross / np.maximum(lengths, 1e-18)
+    return np.concatenate([[0.0], k, [0.0]])
+
+
 class ElasticTube:
     def __init__(self, points, radii, r_min_prime):
         self.nominal = np.array(points, dtype=float)
@@ -129,7 +138,7 @@ class ElasticTube:
         return distance - radius
 
     # (28)-(30) ------------------------------------------------------------
-    def deform(self, obstacles, gamma, zeta, delta_safe, alpha, window, sigma, max_step):
+    def deform(self, obstacles, gamma, zeta, delta_safe, alpha, window, sigma, max_step, limits=None, agents=None):
         previous = self.points.copy()
         force = np.zeros_like(previous)
         for center in obstacles:
@@ -164,12 +173,60 @@ class ElasticTube:
         step = np.linalg.norm(change, axis=1)
         result = previous + change * np.minimum(1.0, max_step / np.maximum(step, 1e-18))[:, None]
         result[0], result[-1] = previous[0], previous[-1]
+        info = dict(curvature_limited=0, follow_limited=0)
+        if limits:
+            result, info = self._limit(previous, result, limits, agents, obstacles, delta_safe)
         self.points = result
-        return dict(active_waypoints=int(touched_count), max_shift=float(np.linalg.norm(result - previous, axis=1).max()))
+        return dict(active_waypoints=int(touched_count), max_shift=float(np.linalg.norm(result - previous, axis=1).max()),
+                    **info)
+
+    def _limit(self, previous, result, limits, agents, obstacles=(), delta_safe=0.0):
+        """Improvement (not in the paper), applied after (28)-(30) and the rate limit:
+        (1) follow limit: waypoints within follow_radius of an agent move at most
+            follow_step per update, so the tube cannot run away from agents inside it;
+        (2) curvature limit: where the new centreline bends tighter than 1/min_radius
+            (and tighter than before), the update is scaled back locally."""
+        change = result - previous
+        follow = 0
+        if agents is not None and len(agents) and limits.get('follow_step') is not None:
+            d = np.linalg.norm(previous[:, None, :] - np.asarray(agents)[None, :, :], axis=2).min(axis=1)
+            near = d <= limits.get('follow_radius', 1.5)
+            step = np.linalg.norm(change, axis=1)
+            cap = near & (step > limits['follow_step'])
+            if limits.get('yield_to_obstacles') and len(obstacles):
+                # E8c: near an obstacle the tube gets priority to move away (no follow cap)
+                d_obs = np.linalg.norm(previous[:, None, :] - np.asarray(obstacles)[None, :, :], axis=2).min(axis=1)
+                cap &= d_obs > delta_safe
+            change[cap] *= (limits['follow_step'] / step[cap])[:, None]
+            follow = int(cap.sum())
+        limited = 0
+        if limits.get('min_radius'):
+            k_max = 1.0 / limits['min_radius']
+            k_before = curvature(previous)
+            scale = np.ones(len(previous))
+            for _ in range(8):
+                k_new = curvature(previous + change * scale[:, None])
+                bad = np.flatnonzero((k_new > k_max) & (k_new > k_before + 1e-9))
+                if not len(bad):
+                    break
+                limited = max(limited, len(bad))
+                for i in bad:
+                    scale[max(1, i - 2):i + 3] *= 0.5
+            else:
+                scale[:] = 0.0                     # still too tight: skip this update entirely
+                limited = len(previous)
+            change *= scale[:, None]
+        out = previous + change
+        out[0], out[-1] = previous[0], previous[-1]
+        return out, dict(curvature_limited=limited, follow_limited=follow)
 
     # local tube and its convex hull (Fig. 4, (31)) -------------------------
-    def local_hull(self, p, fov, max_vertices):
-        """Hull of the contiguous tube piece around p whose waypoints lie within the FOV."""
+    def local_hull(self, p, fov, max_vertices, include_agent=False):
+        """Hull of the contiguous tube piece around p whose waypoints lie within the FOV.
+
+        include_agent (improvement, not in the paper): an agent left outside the tube gets a
+        hull that also contains its own position, so the QP stays feasible and the guide
+        target on the centreline pulls it back instead of leaving it to brake forever."""
         centre = int(round(self.project_index(p)))
         distance = np.linalg.norm(self.points - np.asarray(p), axis=1)
         lo = hi = centre
@@ -179,5 +236,10 @@ class ElasticTube:
             hi += 1
         left, right = self.boundaries()
         samples = np.vstack([left[lo:hi + 1], right[lo:hi + 1]])
-        hull = simplify_hull(convex_hull(samples), max_vertices)
+        if include_agent:
+            ring = np.asarray(p) + 0.1 * np.array([[1, 0], [0, 1], [-1, 0], [0, -1]])
+            samples = np.vstack([samples, ring])
+            hull = simplify_hull(convex_hull(samples), max_vertices + 4)
+        else:
+            hull = simplify_hull(convex_hull(samples), max_vertices)
         return hull, (lo, hi)

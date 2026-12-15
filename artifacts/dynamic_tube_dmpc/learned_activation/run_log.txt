@@ -1,0 +1,30 @@
+collected train_shift-1__risk: 13092 pair-steps, trouble 0.090
+collected train_shift+1__risk: 52342 pair-steps, trouble 0.025
+collected train_shift-1__margin_0.2: 58746 pair-steps, trouble 0.006
+collected train_shift+1__margin_0.2: 37532 pair-steps, trouble 0.039
+collected train_shift-1__always: 44252 pair-steps, trouble 0.008
+collected train_shift+1__always: 44310 pair-steps, trouble 0.017
+model: {"auc_validation": 0.9101450932861072, "threshold": 0.19275756496724678, "recall": 0.9290578887627696, "flag_rate": 0.23430513324986585, "trouble_rate_fit": 0.01628908605392368, "trouble_rate_val": 0.026262445597090563, "n_fit": 116090, "n_val": 134184}
+coef: {'d_now': np.float64(-0.124), 'd_pred_min': np.float64(-3.945), 'k_min': np.float64(-0.826), 'closing_speed': np.float64(-0.232), 'own_speed': np.float64(0.271), 'crowd': np.float64(-0.399)}
+eval test_paper margin_0.2: 11/12 d_min 0.383
+eval test_paper risk: 10/12 d_min 0.196
+eval test_paper margin_0.1: 10/12 d_min 0.237
+eval test_fast margin_0.2: 11/12 d_min 0.341
+eval test_fast risk: 10/12 d_min 0.236
+eval test_fast margin_0.1: 9/12 d_min 0.239
+eval test_fast learned: 11/12 d_min 0.373
+eval test_paper learned: 11/12 d_min 0.370
+eval test_fast always: 11/12 d_min 0.400
+eval test_paper always: 8/12 d_min 0.264
+| Kịch bản | Luật bật BVC | Tới đích | t_finish (s) | d_min (m) | QP vô nghiệm / tổng | Hở thành tube min (m) | Kế hoạch ra ngoài tube | UAV–vật cản min (m) |
+|---|---|---|---|---|---|---|---|---|
+| test_fast | risk | 10/12 | — | 0.236 | 1648 / 9000 | -0.254 | 35 | 0.525 |
+| test_fast | margin_0.1 | 9/12 | — | 0.239 | 2206 / 9000 | -1.447 | 63 | -0.301 |
+| test_fast | margin_0.2 | 11/12 | — | 0.341 | 746 / 9000 | -1.576 | 66 | 0.120 |
+| test_fast | always | 11/12 | — | 0.400 | 696 / 9000 | -1.221 | 89 | 0.392 |
+| test_fast | learned | 11/12 | — | 0.373 | 704 / 9000 | -1.565 | 92 | 0.453 |
+| test_paper | risk | 10/12 | — | 0.196 | 1672 / 9000 | -0.461 | 5 | 0.930 |
+| test_paper | margin_0.1 | 10/12 | — | 0.237 | 1509 / 9000 | -0.747 | 43 | 0.937 |
+| test_paper | margin_0.2 | 11/12 | — | 0.383 | 39 / 9000 | -0.170 | 220 | 0.976 |
+| test_paper | always | 8/12 | — | 0.264 | 2662 / 9000 | -2.027 | 239 | -0.566 |
+| test_paper | learned | 11/12 | — | 0.370 | 710 / 9000 | -1.603 | 122 | 0.764 |

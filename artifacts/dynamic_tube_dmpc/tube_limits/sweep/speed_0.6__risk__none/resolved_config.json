@@ -1,0 +1,123 @@
+{
+ "provenance": "2D adaptation of Dai, Liao, Chen, Drones 2026, 10(3), 177, Section 4.2.2. Paper values: M=12, nominal R=1 m (effective 0.8 m), 19.5 m tube, two obstacles at 0.3 m/s, deformation threshold 1.5 m between nominal tube and obstacle, h=0.2 s, K=15, v_max=1 m/s, r'_min=0.4 m. Obstacle radius/paths read approximately from Fig. 8 (drawn as circles); gamma, zeta, alpha, Gaussian window, max_step, FOV and weights are not published and are choices. delta_safe is centre-to-waypoint (29): 1.0 (R) + 0.65 (obstacle) + 1.5. alpha=0.3 and max_step=0.1 m/step were tuned once on this scenario with obstacles and tube only (no agents) so that the tube clears both obstacles (deformation-only min clearance 0.64 m); the first choice (0.06, 0.05) let the obstacles overrun the tube. FOV 1.5 m chosen to match the ~3 m local hulls in Fig. 5.",
+ "scenario": {
+  "agents": 12,
+  "tube": {
+   "control_points": [
+    [
+     0,
+     0
+    ],
+    [
+     9.75,
+     0
+    ],
+    [
+     19.5,
+     0
+    ]
+   ],
+   "waypoint_spacing": 0.25,
+   "radius_profile": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "obstacles": [
+   {
+    "start": [
+     8.0,
+     3.0
+    ],
+    "velocity": [
+     0.0,
+     -0.6
+    ],
+    "radius": 0.65,
+    "start_time": 0.0,
+    "stop_time": 7.0
+   },
+   {
+    "start": [
+     16.0,
+     -4.0
+    ],
+    "velocity": [
+     0.0,
+     0.6
+    ],
+    "radius": 0.65,
+    "start_time": 0.0,
+    "stop_time": 6.667
+   }
+  ],
+  "formation": {
+   "first_arc": 0.4,
+   "column_spacing": 0.6,
+   "offsets": [
+    -0.5,
+    0.0,
+    0.5
+   ]
+  }
+ },
+ "dmpc": {
+  "h": 0.2,
+  "K": 15,
+  "v_max": 1.0,
+  "a_max": 3.0,
+  "r_min_prime": 0.4,
+  "theta_r": [
+   1.0,
+   1.0
+  ],
+  "limit_mode": "polygon",
+  "polygon_sides": 16,
+  "activation": "risk",
+  "risk_margin": 0.0,
+  "bvc_sign": "corrected",
+  "weights": {
+   "stage": 1.0,
+   "terminal": 10.0,
+   "input": 0.05,
+   "input_change": 0.5
+  },
+  "solver": {
+   "max_iterations": 60,
+   "tolerance": 1e-07
+  }
+ },
+ "local_tube": {
+  "fov": 1.5,
+  "max_vertices": 8,
+  "guide_spacing": 2.0,
+  "switch_radius": 0.8
+ },
+ "deformation": {
+  "enabled": true,
+  "gamma": 1.0,
+  "zeta": 0.1,
+  "delta_safe": 3.15,
+  "alpha": 0.3,
+  "window": 4,
+  "sigma": 2.0,
+  "max_step": 0.1
+ },
+ "run": {
+  "t_max": 150.0,
+  "goal_tolerance": 0.2,
+  "substeps": 10
+ },
+ "report": {
+  "highlight": [
+   0,
+   11
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "sources": {
+  "drone_bench/algorithms/dynamic_tube_dmpc/dmpc.py": "24794220afb6dda3a15696f0ca0aebc08ba08e8166d6d322af15a9725564335b",
+  "drone_bench/algorithms/dynamic_tube_dmpc/simulation.py": "01a02ea24a014f95c3f95cc0b311fc138d91119f9b5ab93dc0c9bf8f4936afe7",
+  "drone_bench/cli/learn_bvc_activation.py": "298191cad16dc948ccfe789da48227ac9e0027abdffca03575859045bb886eec",
+  "configs/experiments/dynamic_tube_dmpc_dynamic.json": "508af7c67443618a774f925503c51d08beff4b3f8f585fcbf7136411d2a7597c"
+ },
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.10.0",
+ "window_steps": 5,
+ "near_infeasible": 0.6
+}

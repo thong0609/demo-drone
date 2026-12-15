@@ -307,6 +307,39 @@ adaptation tự hiện thực để kiểm tra bài phụ, không thay bài chí
   hướng); kiểm tra replay bằng nút Chạy trên trình duyệt; xem lại tham số theo bài
   nếu tìm được code/tài liệu bổ sung của tác giả.
 - [ ] **E6. Đối chiếu với hướng A** trên cùng cảnh (để sau E4–E5).
+- [x] **E7. Thăm dò AI bật BVC (2026-12-15):** nhận xét của GV sau báo cáo: thử AI/học
+  tăng cường, so theo chỉ số của tác giả, cần cải tiến có tiêu chí vượt trội, lưu dữ kiện.
+  Ngân sách vài giờ nên làm bản nhỏ: hồi quy logistic thay luật (26), chỉ được bật sớm
+  hơn. Kết quả: tốt hơn rõ luật của bài (11/12, d_min ≈ 0.37 m, QP vô nghiệm −58 %), nhưng
+  chưa thắng nhất quán luật chỉnh tay biên 0.2 m; UAV ra ngoài tube nhiều hơn. Xem
+  IMPLEMENTATION.md §7, `artifacts/dynamic_tube_dmpc/learned_activation/`.
+- [x] **E8a. Tube không bỏ rơi UAV (2026-12-15):** giới hạn độ cong, giới hạn bám UAV,
+  kéo UAV về tube. Lần đầu đủ 12/12; kết hợp với bản học §7 tốt nhất cả hai kịch bản
+  (12/12, 24.4 s, d_min 0.374 m, 17 QP vô nghiệm). Thành phần quyết định là bám UAV;
+  giới hạn độ cong chưa từng kích hoạt. Cái giá: tube nhường vật cản ít hơn (vật cản
+  0.4 m/s: tube chồng vật cản 0.06 m). IMPLEMENTATION.md §8, `artifacts/dynamic_tube_dmpc/tube_limits/`.
+- [x] **E8b. Quét tốc độ vật cản và xâm nhập sâu (2026-12-15):** tube giới hạn + bản học
+  vẫn 11–12/12, d_min ≈ 0.36–0.39 m ở mọi tốc độ, nhưng UAV **chạm vật cản từ 0.5 m/s**
+  (luật bài: từ 0.8 m/s). Lý do: tube gần UAV chỉ dịch 0.2 m/s, QP không có ràng buộc vật
+  cản. Giới hạn độ cong vẫn không kích hoạt. IMPLEMENTATION.md §8.1.
+- [ ] **E8c. Ràng buộc UAV–vật cản (đang làm):** xong khi không chạm vật cản tới ít nhất
+  0.6 m/s mà vẫn giữ 12/12 ở 0.3–0.4 m/s.
+  - [x] Lần 1 (2026-12-15): nửa mặt phẳng UAV–vật cản trong QP (dự báo vận tốc hiện tại)
+    và tube nhường vật cản. **Chưa đạt:** ở 0.3 m/s có lợi (cách vật cản 0.93 m, vẫn 12/12),
+    nhưng 0.4–0.5 m/s vẫn chạm và tới đích giảm. Lý do: tube bị đè thì bao lồi ∩ ngoài vật
+    cản rỗng, QP vô nghiệm, phanh không biết vật cản. IMPLEMENTATION.md §8.2.
+  - [x] Lần 2 (2026-12-15): tube mềm + né thay vì phanh. **Không còn chạm vật cản tới
+    0.8 m/s**; ở 0.3 m/s bản không giới hạn tube cân bằng nhất (12/12, 25.6 s, d_min 0.370,
+    cách vật cản 0.93 m). Nhưng 0.4–0.8 m/s: d_min tụt còn 0.05–0.19 m vì luật né không
+    nhìn hàng xóm; 0.4 m/s chỉ 10/12. IMPLEMENTATION.md §8.3.
+  - [x] Lần 3 (2026-12-15): QP vô nghiệm thì giải lại với vật cản cứng, BVC mềm (σ ≤ 0.4 m,
+    phạt nặng), tube mềm. QP vô nghiệm thật còn 0–2 lần/chạy; 0.6 m/s 8 → 12/12; 0.8 m/s 10/12.
+  - [x] Lần 4 (2026-12-15): đi vòng phải khi đứng yên. **Thất bại**, tụt 11/12 ở 0.4 và
+    0.6 m/s; kẹt là do hình học đội hình đích, không phải do đối xứng.
+  - [x] Lần 5 (2026-12-15): đổi đích với UAV đã đỗ chắn đường. **12/12 ở 0.3–0.8 m/s**, không
+    chạm vật cản. Đổi bài toán (đích hoán đổi được). IMPLEMENTATION.md §8.4.
+  - [ ] Còn lại: d_min UAV–UAV 0.16–0.33 m < 0.4 m ở 0.4–0.8 m/s do BVC bị nới.
+- [ ] **E8d. Sau đó:** AI v2 có đặc trưng tube; RL chọn tham số có lớp an toàn QP.
 
 **Phát hiện (2026-12-08), trong cấu hình đã chọn:** (1) kích hoạt theo nguy cơ chỉ
 bật BVC khi quỹ đạo dự báo đã dưới r'_min nên QP vô nghiệm thật và d_min < 0.4 m;
@@ -364,3 +397,9 @@ Không sửa ngưỡng, clip state hay bỏ run thất bại để làm đẹp k
 | 2026-11-10 | A2 đã chạy 6 giá trị H, 540 update và 270 replay trong cùng điều kiện; chưa chọn H tối ưu hoặc quy tắc cho mọi môi trường |
 | 2026-11-10 | Giới hạn A3 hiện tại ở báo cáo thông số, giả thiết dự báo và vấn đề độ trễ/tube lúc sử dụng; chưa yêu cầu triển khai có trễ hoặc bay thật |
 | 2026-12-08 | Bắt đầu mục E: tự hiện thực Dynamic Tube DMPC (Dai et al.) 2D; có kết quả E4–E5 đợt 1 |
+| 2026-12-15 | E7: thăm dò AI bật BVC (logistic); thắng luật bài, chưa thắng biên chỉnh tay 0.2 m |
+| 2026-12-15 | E8a: tube không bỏ rơi UAV; lần đầu 12/12; kết hợp bản học tốt nhất cả hai kịch bản |
+| 2026-12-15 | E8b: quét tốc độ vật cản; tube giới hạn chạm vật cản từ 0.5 m/s; giới hạn độ cong không kích hoạt |
+| 2026-12-15 | E8c lần 1: ràng buộc UAV–vật cản trong QP; có lợi ở 0.3 m/s, chưa đạt ở 0.4–0.5 m/s |
+| 2026-12-15 | E8c lần 2: tube mềm + né; hết chạm vật cản tới 0.8 m/s, nhưng d_min UAV–UAV tụt ở ≥ 0.4 m/s |
+| 2026-12-15 | E8c lần 3–5: ưu tiên ràng buộc + đổi đích; 12/12 ở 0.3–0.8 m/s, không chạm vật cản; d_min < 0.4 m ở ≥ 0.4 m/s; đi vòng phải thất bại |

@@ -155,5 +155,163 @@ class SimulationSmokeTests(unittest.TestCase):
         self.assertIsNotNone(result['frames'][-1]['centreline'])
 
 
+class LearnedActivationTests(unittest.TestCase):
+    """Pair logging must not change behaviour; 'learned' with an unreachable threshold equals rule (26)."""
+
+    def _short(self):
+        cfg = json.loads((ROOT / 'configs/experiments/dynamic_tube_dmpc_dynamic.json').read_text(encoding='utf-8'))
+        cfg['run']['t_max'] = 3.0
+        return cfg
+
+    @staticmethod
+    def _trace(result):
+        return [(s['statuses'], s['active'], round(s['d_min'], 12)) for s in result['steps']]
+
+    def test_logging_does_not_change_the_run(self):
+        plain = run(self._short())
+        cfg = self._short()
+        cfg['dmpc']['log_pairs'] = True
+        logged = run(cfg)
+        self.assertEqual(self._trace(plain), self._trace(logged))
+        self.assertTrue(any(p['pairs'] for p in logged['pairs']))
+        self.assertEqual(plain['pairs'], [])
+
+    def test_learned_with_unreachable_threshold_equals_paper_rule(self):
+        model = dict(mean=[0] * 6, scale=[1] * 6, coef=[0] * 6, intercept=0.0, threshold=2.0)
+        cfg = self._short()
+        cfg['dmpc'].update(activation='learned', learned_model=model)
+        self.assertEqual(self._trace(run(self._short())), self._trace(run(cfg)))
+
+    def test_learned_activation_only_adds_constraints(self):
+        model = dict(mean=[0] * 6, scale=[1] * 6, coef=[0] * 6, intercept=0.0, threshold=0.0)   # always fires
+        cfg = self._short()
+        cfg['dmpc'].update(activation='learned', learned_model=model)
+        eager = run(cfg)['steps']
+        rule = run(self._short())['steps']
+        self.assertGreaterEqual(sum(map(sum, (s['active'] for s in eager[:1]))),
+                                sum(map(sum, (s['active'] for s in rule[:1]))))
+
+
+
+class TubeLimitTests(unittest.TestCase):
+    """Improvement step A: curvature limit, follow limit, recovery hull."""
+
+    def _tube(self):
+        xs = np.linspace(0, 10, 41)
+        return ElasticTube(np.stack([xs, np.zeros_like(xs)], axis=1), np.ones(41), 0.4)
+
+    def _push(self, tube, limits=None, agents=None, steps=30):
+        for _ in range(steps):
+            tube.deform([[5.0, 0.8]], 1.0, 0.1, 3.15, 0.3, 4, 2.0, 0.1, limits=limits, agents=agents)
+        return tube
+
+    def test_curvature_limit_keeps_radius_above_minimum(self):
+        from drone_bench.algorithms.dynamic_tube_dmpc.tube import curvature
+        free = self._push(self._tube())
+        limited = self._push(self._tube(), limits=dict(min_radius=5.0))
+        self.assertGreater(curvature(free.points).max(), 1 / 5.0)
+        self.assertLessEqual(curvature(limited.points).max(), 1 / 5.0 + 1e-6)
+        self.assertGreater(np.abs(limited.points[:, 1]).max(), 0.05)      # still deforms
+
+    def test_follow_limit_caps_waypoints_near_agents(self):
+        tube = self._tube()
+        before = tube.points.copy()
+        agent = np.array([[5.0, 0.0]])
+        tube.deform([[5.0, 0.8]], 1.0, 0.1, 3.15, 0.3, 4, 2.0, 0.1,
+                    limits=dict(follow_step=0.02, follow_radius=1.0), agents=agent)
+        moved = np.linalg.norm(tube.points - before, axis=1)
+        near = np.linalg.norm(before - agent, axis=1) <= 1.0
+        self.assertLessEqual(moved[near].max(), 0.02 + 1e-9)
+        self.assertGreater(moved[~near].max(), 0.02)
+
+    def test_recovery_hull_contains_agent_outside_tube(self):
+        tube = self._tube()
+        p = np.array([5.0, 1.2])                                            # outside (Rtube 0.8)
+        self.assertLess(tube.signed_clearance(p)[0], 0)
+        hull, _ = tube.local_hull(p, 1.5, 8, include_agent=True)
+        normals, offsets = halfspaces(hull)
+        self.assertTrue(np.all(normals @ p <= offsets + 1e-9))
+        plain, _ = tube.local_hull(p, 1.5, 8)
+        n2, o2 = halfspaces(plain)
+        self.assertFalse(np.all(n2 @ p <= o2 + 1e-9))
+
+
+class ObstacleConstraintTests(unittest.TestCase):
+    def test_plan_keeps_predicted_positions_off_obstacle(self):
+        cfg = json.loads((ROOT / 'configs/experiments/dynamic_tube_dmpc_dynamic.json').read_text(encoding='utf-8'))['dmpc']
+        cfg['obstacle_constraint'] = True
+        planner = AgentPlanner(cfg)
+        K = cfg['K']
+        x = np.array([0.0, 0.0, 1.0, 0.0])
+        apt = np.array([[0.2 * (k + 1), 0.0] for k in range(K)])
+        hull = np.array([[-1, -2], [6, -2], [6, 2], [-1, 2]], dtype=float)
+        normals, offsets = halfspaces(hull)
+        obstacle = (np.tile([2.0, 0.3], (K, 1)), 0.5)
+        U, info = planner.plan(x, np.zeros(2), np.array([5.0, 0.0]), normals, offsets, apt, {}, [obstacle])
+        self.assertEqual(info['status'], 'optimal')
+        self.assertGreater(info['obstacle_rows'], 0)
+        P, _ = planner.predict(x, U)
+        self.assertGreaterEqual(np.linalg.norm(P - [2.0, 0.3], axis=1).min(), 0.5 + 0.2 - 1e-6)
+        free, _ = AgentPlanner(dict(cfg, obstacle_constraint=False)).plan(
+            x, np.zeros(2), np.array([5.0, 0.0]), normals, offsets, apt, {}, [obstacle])
+        P_free, _ = planner.predict(x, free)
+        self.assertLess(np.linalg.norm(P_free - [2.0, 0.3], axis=1).min(), 0.7)
+
+
+class SoftTubeAndEvadeTests(unittest.TestCase):
+    def _setup(self, soft):
+        cfg = json.loads((ROOT / 'configs/experiments/dynamic_tube_dmpc_dynamic.json').read_text(encoding='utf-8'))['dmpc']
+        if soft:
+            cfg['soft_tube'] = dict(rho_quad=1e3, rho_lin=1e2, max=1.0)
+        hull = np.array([[-1, -0.5], [6, -0.5], [6, 0.5], [-1, 0.5]], dtype=float)
+        return AgentPlanner(cfg), halfspaces(hull), cfg['K']
+
+    def test_soft_tube_unused_when_hard_problem_feasible(self):
+        planner, (n, o), K = self._setup(True)
+        x = np.array([0.0, 0.0, 0.5, 0.0])
+        apt = np.array([[0.1 * (k + 1), 0.0] for k in range(K)])
+        U, info = planner.plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, {})
+        hard, _ = self._setup(False)[0].plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, {})
+        self.assertLess(info['tube_slack'], 1e-4)
+        np.testing.assert_allclose(U, hard, atol=1e-3)
+
+    def test_soft_tube_keeps_agent_outside_hull_feasible(self):
+        x = np.array([0.0, 0.9, 0.0, 0.0])                                   # 0.4 m outside the hull
+        hard, (n, o), K = self._setup(False)
+        apt = np.tile(x[:2], (K, 1))
+        U, info = hard.plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, {})
+        self.assertIsNone(U)
+        soft, _, _ = self._setup(True)
+        U, info = soft.plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, {})
+        self.assertEqual(info['status'], 'optimal')
+        self.assertGreater(info['tube_slack'], 0.3)
+
+    def test_evade_moves_away_from_obstacle(self):
+        from drone_bench.algorithms.dynamic_tube_dmpc.simulation import _evade
+        A, B = system(0.2)
+        x = np.array([0.0, 0.0, 0.0, 0.0])
+        preds = [(np.array([[0.6 + 0.0 * k, 0.0] for k in range(15)]), 0.3)]
+        out = _evade(x, A, B, 0.2, 3.0, 1.0, preds, 6, 1.0)
+        self.assertLess(out[-1][0][0], -0.1)                                 # moved in -x, away from obstacle
+
+    def test_priority_fallback_relaxes_bvc_only_when_infeasible(self):
+        cfg = json.loads((ROOT / 'configs/experiments/dynamic_tube_dmpc_dynamic.json').read_text(encoding='utf-8'))['dmpc']
+        cfg.update(soft_tube=dict(rho_quad=1e3, rho_lin=1e2, max=1.0),
+                   priority_fallback=dict(rho_quad=1e4, rho_lin=1e3, max=0.4))
+        planner = AgentPlanner(cfg)
+        hull = np.array([[-1, -0.5], [6, -0.5], [6, 0.5], [-1, 0.5]], dtype=float)
+        n, o = halfspaces(hull)
+        K = cfg['K']
+        x = np.zeros(4)
+        apt = np.tile(x[:2], (K, 1))
+        far = {1: np.tile([3.0, 0.0], (K, 1))}
+        U, info = planner.plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, far)
+        self.assertEqual(info['status'], 'optimal')                        # no relaxation needed
+        close = {1: np.tile([0.15, 0.0], (K, 1))}                            # 0.15 m apart: hard BVC infeasible
+        U, info = planner.plan(x, np.zeros(2), np.array([5.0, 0.0]), n, o, apt, close)
+        self.assertEqual(info['status'], 'relaxed')
+        self.assertGreater(info['bvc_slack'], 0.0)
+        self.assertLessEqual(info['bvc_slack'], 0.4 + 1e-6)
+
 if __name__ == '__main__':
     unittest.main()

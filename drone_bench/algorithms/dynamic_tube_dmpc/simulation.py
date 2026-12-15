@@ -33,6 +33,29 @@ def _braking(x, A, B, h, a_max, steps):
     return out
 
 
+def _evade(x, A, B, h, a_max, v_max, obstacle_preds, steps, trigger):
+    """E8c-2 fallback (not in the paper): if an obstacle surface is within `trigger`, fly
+    straight away from it at v_max (input clipped to a_max), else brake. Same format as _braking."""
+    out = []
+    for k in range(steps):
+        p, v = x[:2], x[2:]
+        away, closest = None, np.inf
+        for centres, radius in obstacle_preds:
+            # centres[q] is the prediction at t + (q+1) h; state k is at t + k h
+            c = centres[min(k - 1, len(centres) - 1)] if k else centres[0] - (centres[1] - centres[0])
+            gap = np.linalg.norm(p - c) - radius
+            if gap < closest:
+                closest, away = gap, (p - c) / max(np.linalg.norm(p - c), 1e-9)
+        target = away * v_max if away is not None and closest < trigger else np.zeros(2)
+        u = (target - v) / h
+        norm = np.linalg.norm(u)
+        if norm > a_max:
+            u = u * a_max / norm
+        out.append((x, u))
+        x = A @ x + B @ u
+    return out
+
+
 def _min_pair(positions):
     best = np.inf
     for i, j in itertools.combinations(range(len(positions)), 2):
@@ -78,6 +101,13 @@ def run(config, record_every=1, progress=None):
     deform = config.get('deformation', {})
     deform_on = deform.get('enabled', False)
     local = config['local_tube']
+    limits = config.get('tube_limits', {})          # improvement step A (off unless enabled)
+    limits = limits if limits.get('enabled') else {}
+    recoveries = curvature_limited = follow_limited = 0
+    evasions = soft_used = 0
+    # E8c-4 (not in the paper): right-hand detour when an agent sits still away from its goal.
+    deadlock = config.get('deadlock') or {}
+    detours = 0
     run_cfg = config['run']
     x = [np.concatenate([tube.at(*s), [0.0, 0.0]]) for s in starts]
     u_prev = [np.zeros(2) for _ in range(M)]
@@ -85,8 +115,10 @@ def run(config, record_every=1, progress=None):
     plans = [None] * M
     guides = [GuideSequence(tube, local['guide_spacing'], g[0]) for g in goals]
     reached = [None] * M
+    still, detour_until = [0] * M, [-1] * M
     highlight = config.get('report', {}).get('highlight', [0, M - 1])
     frames, plan_records, step_records = [], [], []
+    pair_records = []                      # only filled when dmpc.log_pairs (learned-activation data)
     statuses, fallbacks = {}, 0
     solve_times, plan_times = [], []
     d_min_knot = d_min_cont = np.inf
@@ -103,24 +135,64 @@ def run(config, record_every=1, progress=None):
         deform_info = dict(active_waypoints=0, max_shift=0.0)
         if deform_on and obstacles:
             deform_info = tube.deform(centres, deform['gamma'], deform['zeta'], deform['delta_safe'],
-                                      deform['alpha'], deform['window'], deform['sigma'], deform['max_step'])
+                                      deform['alpha'], deform['window'], deform['sigma'], deform['max_step'],
+                                      limits=limits or None, agents=[xi[:2] for xi in x])
+            curvature_limited += deform_info.get('curvature_limited', 0) > 0
+            follow_limited += deform_info.get('follow_limited', 0) > 0
         polygon = tube.polygon()
         for o, c in zip(obstacles, centres):
             tube_obstacle_min = min(tube_obstacle_min, tube.obstacle_clearance(c, o.radius))
         new_u, new_apts, hulls, infos = [], [], {}, []
+        # constant-velocity prediction from the current obstacle state (not the true future path)
+        steps_ahead = h * np.arange(1, K + 1)[:, None]
+        obstacle_preds = [(c + steps_ahead * o.current_velocity(t), o.radius) for o, c in zip(obstacles, centres)]
+        step_pairs = []
         for i in range(M):
             p = x[i][:2]
             goal_point = tube.at(*goals[i])
             offset = goals[i][1] if local.get('subgoal', 'centreline') == 'offset' else 0.0
             target, kind = guides[i].target(tube, p, goal_point, local['switch_radius'], offset)
-            hull, span = tube.local_hull(p, local['fov'], local['max_vertices'])
+            if deadlock and reached[i] is None:
+                away = goal_point - p
+                if np.linalg.norm(x[i][2:]) < deadlock.get('speed', 0.05) and np.linalg.norm(away) > run_cfg['goal_tolerance']:
+                    still[i] += 1
+                else:
+                    still[i] = 0
+                if still[i] >= deadlock.get('window', 25) and deadlock.get('mode') == 'swap':
+                    # swap goals with a parked neighbour that sits closer to i's goal (agents identical)
+                    still[i] = 0
+                    near = [j for j in range(M) if j != i and reached[j] is not None
+                            and np.linalg.norm(x[j][:2] - p) < deadlock.get('radius', 0.6)
+                            and np.linalg.norm(x[j][:2] - goal_point) < np.linalg.norm(away)]
+                    if near:
+                        j = min(near, key=lambda k: np.linalg.norm(x[k][:2] - goal_point))
+                        goals[i], goals[j] = goals[j], goals[i]
+                        guides[i], guides[j] = guides[j], guides[i]
+                        reached[j] = None
+                        detours += 1
+                        goal_point = tube.at(*goals[i])
+                        target, kind = guides[i].target(tube, p, goal_point, local['switch_radius'], offset)
+                elif still[i] >= deadlock.get('window', 25) and detour_until[i] < step:
+                    detour_until[i], still[i] = step + deadlock.get('hold', 15), 0
+                    detours += 1
+                if detour_until[i] >= step:
+                    ahead = (target - p) / max(np.linalg.norm(target - p), 1e-9)
+                    right = np.array([ahead[1], -ahead[0]])
+                    target = p + deadlock.get('shift', 0.6) * right + deadlock.get('forward', 0.2) * ahead
+                    kind = ('detour', None)
+            left_out = bool(limits.get('recover')) and tube.signed_clearance(p)[0] < 0
+            recoveries += left_out
+            hull, span = tube.local_hull(p, local['fov'], local['max_vertices'], include_agent=left_out)
             normals, offsets = halfspaces(hull)
             neighbours = {j: apts[j] for j in range(M) if j != i}
-            U, info = planner.plan(x[i], u_prev[i], target, normals, offsets, apts[i], neighbours)
+            U, info = planner.plan(x[i], u_prev[i], target, normals, offsets, apts[i], neighbours, obstacle_preds)
             statuses[info['status']] = statuses.get(info['status'], 0) + 1
+            soft_used += (info.get('tube_slack') or 0.0) > 1e-4
+            if planner.log_pairs:
+                step_pairs.extend((i, j, f, a, sc) for j, f, a, sc in planner.pair_log)
             solve_times.append(info['solve_time'])
             plan_times.append(info['assembly_time'] + info['solve_time'])
-            ok = U is not None and info['status'] == 'optimal'
+            ok = U is not None and info['status'] in ('optimal', 'relaxed')
             if ok:
                 plans[i] = (x[i].copy(), U)
                 P, _ = planner.predict(x[i], U)
@@ -133,7 +205,12 @@ def run(config, record_every=1, progress=None):
                 # Paper gives no failure policy. Choice: brake within ||u||<=a_max and
                 # broadcast that braking trajectory as the APT; every case is counted.
                 fallbacks += 1
-                braking = _braking(x[i], A, B, h, dm['a_max'], K + 1)
+                if dm.get('fallback') == 'evade':
+                    evasions += 1
+                    braking = _evade(x[i], A, B, h, dm['a_max'], dm['v_max'], obstacle_preds, K + 1,
+                                     dm.get('evade_trigger', 1.0))
+                else:
+                    braking = _braking(x[i], A, B, h, dm['a_max'], K + 1)
                 u = braking[0][1]
                 new_apts.append(np.array([state[:2] for state, _ in braking[1:]]))
             new_u.append(u)
@@ -164,6 +241,9 @@ def run(config, record_every=1, progress=None):
         for i in range(M):
             if reached[i] is None and np.linalg.norm(positions[i] - tube.at(*goals[i])) <= run_cfg['goal_tolerance']:
                 reached[i] = t
+        if planner.log_pairs:
+            pair_records.append(dict(t=t, positions=[p.round(4).tolist() for p in positions],
+                                     statuses=[f['status'] for f in infos], pairs=step_pairs))
         step_records.append(dict(t=t, d_min=d_knot, wall=clearance.round(4).tolist(),
                                  active=[f['active'] for f in infos], statuses=[f['status'] for f in infos],
                                  deform=deform_info))
@@ -187,10 +267,12 @@ def run(config, record_every=1, progress=None):
         min_agent_obstacle_surface=obstacle_agent_min if obstacles else None,
         min_tube_obstacle_clearance=tube_obstacle_min if obstacles else None,
         max_speed=max_speed, max_input=max_input,
+        recoveries=recoveries, fallback_evade=evasions, plans_using_tube_slack=soft_used, deadlock_detours=detours, steps_curvature_limited=curvature_limited, steps_follow_limited=follow_limited,
         qp_status=statuses, fallbacks=fallbacks, qp_solves=len(solve_times),
         solve_time=_quantiles(solve_times), plan_time=_quantiles(plan_times),
         wall_clock=time.perf_counter() - wall_started)
     geometry = dict(nominal=tube.nominal.round(4).tolist(), rtube=tube.rtube.round(4).tolist(),
                     radius=tube.radius.round(4).tolist(),
                     obstacle_radius=[o.radius for o in obstacles], goals=[tube.at(*g).round(4).tolist() for g in goals])
-    return dict(summary=summary, steps=step_records, frames=frames, geometry=geometry, reached=reached)
+    return dict(summary=summary, steps=step_records, frames=frames, geometry=geometry, reached=reached,
+                pairs=pair_records)
