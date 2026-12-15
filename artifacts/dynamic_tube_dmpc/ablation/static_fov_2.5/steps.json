@@ -1,0 +1,8816 @@
+{
+ "steps": [
+  {
+   "t": 0.2,
+   "d_min": 0.47041111951817455,
+   "wall": [
+    0.3805,
+    0.9689,
+    0.3837,
+    0.3555,
+    0.9436,
+    0.3571,
+    0.3179,
+    0.9082,
+    0.3358,
+    0.2835
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 0.4,
+   "d_min": 0.46225904702848214,
+   "wall": [
+    0.3882,
+    0.9658,
+    0.3947,
+    0.3647,
+    0.9417,
+    0.3682,
+    0.3162,
+    0.8973,
+    0.383,
+    0.2872
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 0.6,
+   "d_min": 0.4573870260086704,
+   "wall": [
+    0.3925,
+    0.9641,
+    0.4008,
+    0.3696,
+    0.9407,
+    0.374,
+    0.3155,
+    0.8904,
+    0.45,
+    0.2894
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 0.8,
+   "d_min": 0.4525150116738938,
+   "wall": [
+    0.3968,
+    0.9624,
+    0.4069,
+    0.3745,
+    0.9396,
+    0.3799,
+    0.3148,
+    0.8835,
+    0.4995,
+    0.2916
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 1.0,
+   "d_min": 0.4466142668616077,
+   "wall": [
+    0.4024,
+    0.9602,
+    0.4147,
+    0.381,
+    0.9383,
+    0.3878,
+    0.3136,
+    0.8754,
+    0.5287,
+    0.2943
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 1.2,
+   "d_min": 0.44071362431612837,
+   "wall": [
+    0.4079,
+    0.9579,
+    0.4226,
+    0.3876,
+    0.9369,
+    0.3957,
+    0.3125,
+    0.8674,
+    0.5425,
+    0.297
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 1.4,
+   "d_min": 0.4353325195861733,
+   "wall": [
+    0.4127,
+    0.956,
+    0.4294,
+    0.3932,
+    0.9357,
+    0.4025,
+    0.3118,
+    0.8606,
+    0.548,
+    0.2994
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 1.6,
+   "d_min": 0.4299514167894119,
+   "wall": [
+    0.4176,
+    0.9541,
+    0.4363,
+    0.3988,
+    0.9345,
+    0.4092,
+    0.3119,
+    0.8542,
+    0.5535,
+    0.3018
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 1.8,
+   "d_min": 0.42444568742883415,
+   "wall": [
+    0.4226,
+    0.9521,
+    0.4433,
+    0.4046,
+    0.9333,
+    0.4162,
+    0.312,
+    0.8477,
+    0.562,
+    0.3043
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 2.0,
+   "d_min": 0.4189399675338982,
+   "wall": [
+    0.4276,
+    0.9501,
+    0.4504,
+    0.4104,
+    0.9321,
+    0.4232,
+    0.312,
+    0.8413,
+    0.5705,
+    0.3076
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 2.2,
+   "d_min": 0.41357687466355014,
+   "wall": [
+    0.4324,
+    0.9484,
+    0.4571,
+    0.4159,
+    0.9309,
+    0.4298,
+    0.3121,
+    0.835,
+    0.5775,
+    0.311
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 2.4,
+   "d_min": 0.40821378186248625,
+   "wall": [
+    0.4373,
+    0.9468,
+    0.4639,
+    0.4214,
+    0.9298,
+    0.4364,
+    0.3122,
+    0.8287,
+    0.5846,
+    0.3143
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 2.6,
+   "d_min": 0.4029399613453897,
+   "wall": [
+    0.4422,
+    0.9452,
+    0.4704,
+    0.4269,
+    0.9286,
+    0.443,
+    0.3123,
+    0.8226,
+    0.592,
+    0.3177
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 2.8,
+   "d_min": 0.39766614084255886,
+   "wall": [
+    0.4472,
+    0.9435,
+    0.4769,
+    0.4323,
+    0.9275,
+    0.4495,
+    0.3124,
+    0.8164,
+    0.5994,
+    0.321
+   ],
+   "active": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 3.0,
+   "d_min": 0.4067557680623731,
+   "wall": [
+    0.4528,
+    0.942,
+    0.4831,
+    0.4376,
+    0.9264,
+    0.4558,
+    0.3125,
+    0.8103,
+    0.6064,
+    0.3242
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 3.2,
+   "d_min": 0.4014544041730512,
+   "wall": [
+    0.4722,
+    0.9404,
+    0.4894,
+    0.4428,
+    0.9254,
+    0.4621,
+    0.3132,
+    0.8046,
+    0.6126,
+    0.3275
+   ],
+   "active": [
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 3.4,
+   "d_min": 0.3842429788719103,
+   "wall": [
+    0.486,
+    0.9388,
+    0.4955,
+    0.4244,
+    0.9311,
+    0.4683,
+    0.3144,
+    0.7972,
+    0.6185,
+    0.3307
+   ],
+   "active": [
+    4,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 3.6,
+   "d_min": 0.3671505521460984,
+   "wall": [
+    0.4863,
+    0.9373,
+    0.5016,
+    0.3924,
+    0.9332,
+    0.4745,
+    0.3155,
+    0.7756,
+    0.6243,
+    0.3339
+   ],
+   "active": [
+    0,
+    3,
+    3,
+    1,
+    4,
+    3,
+    3,
+    1,
+    2,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 3.8,
+   "d_min": 0.40004151524799275,
+   "wall": [
+    0.4902,
+    0.9363,
+    0.5075,
+    0.3785,
+    0.9268,
+    0.4805,
+    0.314,
+    0.7455,
+    0.63,
+    0.318
+   ],
+   "active": [
+    3,
+    1,
+    0,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 4.0,
+   "d_min": 0.3937781982539143,
+   "wall": [
+    0.4938,
+    0.9318,
+    0.5134,
+    0.3649,
+    0.9206,
+    0.4865,
+    0.3124,
+    0.7294,
+    0.6356,
+    0.2476
+   ],
+   "active": [
+    3,
+    0,
+    3,
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 4.2,
+   "d_min": 0.40008485373016855,
+   "wall": [
+    0.4983,
+    0.9284,
+    0.5201,
+    0.3514,
+    0.8829,
+    0.4922,
+    0.3147,
+    0.7199,
+    0.6348,
+    0.1389
+   ],
+   "active": [
+    0,
+    3,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 4.4,
+   "d_min": 0.41034294423650247,
+   "wall": [
+    0.5028,
+    0.9236,
+    0.5425,
+    0.3238,
+    0.8186,
+    0.5108,
+    0.3171,
+    0.7127,
+    0.6394,
+    0.0821
+   ],
+   "active": [
+    3,
+    1,
+    1,
+    2,
+    2,
+    1,
+    3,
+    2,
+    2,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 4.6,
+   "d_min": 0.40435876356818795,
+   "wall": [
+    0.5063,
+    0.9245,
+    0.5785,
+    0.2713,
+    0.8175,
+    0.5239,
+    0.3177,
+    0.7119,
+    0.655,
+    0.1072
+   ],
+   "active": [
+    1,
+    1,
+    3,
+    2,
+    3,
+    5,
+    1,
+    2,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 4.8,
+   "d_min": 0.3611214561241449,
+   "wall": [
+    0.5097,
+    0.9302,
+    0.5989,
+    0.2348,
+    0.8322,
+    0.5239,
+    0.3183,
+    0.7111,
+    0.6673,
+    0.1357
+   ],
+   "active": [
+    4,
+    3,
+    4,
+    2,
+    1,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 5.0,
+   "d_min": 0.3933059681478292,
+   "wall": [
+    0.5141,
+    0.9257,
+    0.6003,
+    0.2265,
+    0.8513,
+    0.5199,
+    0.3198,
+    0.7075,
+    0.6747,
+    0.133
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    3,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 5.2,
+   "d_min": 0.38763758068589055,
+   "wall": [
+    0.5186,
+    0.9213,
+    0.6001,
+    0.2414,
+    0.8751,
+    0.5202,
+    0.3222,
+    0.704,
+    0.6796,
+    0.1322
+   ],
+   "active": [
+    4,
+    5,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 5.4,
+   "d_min": 0.3770831534340291,
+   "wall": [
+    0.5221,
+    0.9136,
+    0.5958,
+    0.2554,
+    0.8997,
+    0.5246,
+    0.3222,
+    0.7154,
+    0.6832,
+    0.1499
+   ],
+   "active": [
+    1,
+    1,
+    3,
+    4,
+    3,
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 5.6,
+   "d_min": 0.39139521528595095,
+   "wall": [
+    0.5355,
+    0.8948,
+    0.6055,
+    0.2568,
+    0.9046,
+    0.5187,
+    0.3238,
+    0.7269,
+    0.6869,
+    0.1715
+   ],
+   "active": [
+    2,
+    0,
+    1,
+    3,
+    3,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 5.8,
+   "d_min": 0.4028471524408932,
+   "wall": [
+    0.5405,
+    0.8836,
+    0.617,
+    0.2572,
+    0.8996,
+    0.5206,
+    0.3273,
+    0.7285,
+    0.6901,
+    0.1737
+   ],
+   "active": [
+    3,
+    4,
+    4,
+    0,
+    3,
+    0,
+    2,
+    3,
+    0,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 6.0,
+   "d_min": 0.405697793327217,
+   "wall": [
+    0.5321,
+    0.8873,
+    0.6181,
+    0.2576,
+    0.898,
+    0.5348,
+    0.3381,
+    0.7381,
+    0.6933,
+    0.1714
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    5,
+    2,
+    5,
+    2,
+    2,
+    4,
+    3
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 6.2,
+   "d_min": 0.3782459113832359,
+   "wall": [
+    0.5287,
+    0.8909,
+    0.6192,
+    0.2522,
+    0.8623,
+    0.57,
+    0.3777,
+    0.7401,
+    0.6837,
+    0.1662
+   ],
+   "active": [
+    4,
+    3,
+    2,
+    2,
+    4,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 6.4,
+   "d_min": 0.361342319495417,
+   "wall": [
+    0.5229,
+    0.885,
+    0.6215,
+    0.2267,
+    0.8403,
+    0.6053,
+    0.4521,
+    0.7343,
+    0.667,
+    0.1669
+   ],
+   "active": [
+    0,
+    1,
+    1,
+    1,
+    3,
+    3,
+    0,
+    3,
+    0,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 6.6,
+   "d_min": 0.3874213372590112,
+   "wall": [
+    0.5175,
+    0.8645,
+    0.6237,
+    0.1892,
+    0.8403,
+    0.5958,
+    0.5117,
+    0.741,
+    0.6597,
+    0.1846
+   ],
+   "active": [
+    5,
+    1,
+    2,
+    0,
+    4,
+    2,
+    3,
+    1,
+    3,
+    3
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 6.8,
+   "d_min": 0.40330465996011944,
+   "wall": [
+    0.5058,
+    0.85,
+    0.6286,
+    0.1564,
+    0.8388,
+    0.5568,
+    0.5286,
+    0.7563,
+    0.6656,
+    0.2217
+   ],
+   "active": [
+    1,
+    2,
+    0,
+    2,
+    1,
+    0,
+    3,
+    2,
+    1,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 7.0,
+   "d_min": 0.4014413812513376,
+   "wall": [
+    0.4755,
+    0.8504,
+    0.6443,
+    0.1363,
+    0.8476,
+    0.5365,
+    0.5272,
+    0.7645,
+    0.672,
+    0.248
+   ],
+   "active": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    5,
+    2,
+    3,
+    2,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 7.2,
+   "d_min": 0.3934631560217139,
+   "wall": [
+    0.4577,
+    0.851,
+    0.6717,
+    0.1315,
+    0.8624,
+    0.5138,
+    0.5287,
+    0.7603,
+    0.6738,
+    0.2834
+   ],
+   "active": [
+    5,
+    0,
+    1,
+    3,
+    1,
+    2,
+    3,
+    3,
+    2,
+    4
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 7.4,
+   "d_min": 0.40003680135301545,
+   "wall": [
+    0.4607,
+    0.8475,
+    0.7029,
+    0.1355,
+    0.866,
+    0.4786,
+    0.5316,
+    0.7254,
+    0.6718,
+    0.3186
+   ],
+   "active": [
+    0,
+    1,
+    1,
+    1,
+    4,
+    0,
+    3,
+    2,
+    2,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 7.6,
+   "d_min": 0.40756122610061984,
+   "wall": [
+    0.4637,
+    0.8401,
+    0.7416,
+    0.15,
+    0.8686,
+    0.4701,
+    0.5289,
+    0.6947,
+    0.6675,
+    0.3055
+   ],
+   "active": [
+    5,
+    1,
+    1,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 7.8,
+   "d_min": 0.41317541452438955,
+   "wall": [
+    0.4527,
+    0.8367,
+    0.7945,
+    0.1734,
+    0.8706,
+    0.4743,
+    0.5196,
+    0.6894,
+    0.659,
+    0.2775
+   ],
+   "active": [
+    1,
+    2,
+    2,
+    2,
+    4,
+    2,
+    4,
+    3,
+    2,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 8.0,
+   "d_min": 0.3671556000788162,
+   "wall": [
+    0.4134,
+    0.8377,
+    0.8339,
+    0.1838,
+    0.8743,
+    0.4845,
+    0.5133,
+    0.6824,
+    0.6651,
+    0.2571
+   ],
+   "active": [
+    2,
+    1,
+    3,
+    1,
+    2,
+    0,
+    2,
+    2,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 8.2,
+   "d_min": 0.3457633438110706,
+   "wall": [
+    0.3519,
+    0.787,
+    0.8154,
+    0.178,
+    0.8606,
+    0.4947,
+    0.5133,
+    0.6808,
+    0.6824,
+    0.2496
+   ],
+   "active": [
+    4,
+    1,
+    1,
+    4,
+    3,
+    5,
+    5,
+    6,
+    3,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 8.4,
+   "d_min": 0.3713848734734051,
+   "wall": [
+    0.3059,
+    0.7361,
+    0.7449,
+    0.1773,
+    0.8767,
+    0.4947,
+    0.5381,
+    0.6845,
+    0.6982,
+    0.2542
+   ],
+   "active": [
+    2,
+    3,
+    1,
+    3,
+    1,
+    2,
+    4,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 8.6,
+   "d_min": 0.38428124607772496,
+   "wall": [
+    0.2969,
+    0.7467,
+    0.6983,
+    0.1887,
+    0.8199,
+    0.518,
+    0.563,
+    0.6882,
+    0.715,
+    0.2701
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    3,
+    3,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 8.8,
+   "d_min": 0.36966397054415095,
+   "wall": [
+    0.2986,
+    0.7578,
+    0.6919,
+    0.1941,
+    0.7817,
+    0.5413,
+    0.563,
+    0.6882,
+    0.7293,
+    0.2974
+   ],
+   "active": [
+    6,
+    6,
+    1,
+    3,
+    6,
+    4,
+    4,
+    4,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 9.0,
+   "d_min": 0.4007343664009012,
+   "wall": [
+    0.2999,
+    0.7446,
+    0.6903,
+    0.1791,
+    0.7947,
+    0.533,
+    0.5766,
+    0.6886,
+    0.7414,
+    0.3356
+   ],
+   "active": [
+    0,
+    0,
+    3,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 9.2,
+   "d_min": 0.39584451881545446,
+   "wall": [
+    0.3012,
+    0.7313,
+    0.7006,
+    0.1684,
+    0.8249,
+    0.5241,
+    0.6251,
+    0.6891,
+    0.7518,
+    0.3834
+   ],
+   "active": [
+    3,
+    4,
+    0,
+    3,
+    1,
+    0,
+    1,
+    4,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 9.4,
+   "d_min": 0.40753950547807255,
+   "wall": [
+    0.3025,
+    0.7286,
+    0.711,
+    0.1889,
+    0.8124,
+    0.5235,
+    0.6863,
+    0.6829,
+    0.7457,
+    0.4211
+   ],
+   "active": [
+    0,
+    0,
+    4,
+    2,
+    3,
+    4,
+    2,
+    3,
+    2,
+    2
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 9.6,
+   "d_min": 0.40545542771212006,
+   "wall": [
+    0.3039,
+    0.726,
+    0.7061,
+    0.23,
+    0.7828,
+    0.5241,
+    0.7349,
+    0.6768,
+    0.7206,
+    0.4265
+   ],
+   "active": [
+    4,
+    5,
+    2,
+    3,
+    4,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 9.8,
+   "d_min": 0.4122480623655118,
+   "wall": [
+    0.3052,
+    0.7189,
+    0.6843,
+    0.2755,
+    0.791,
+    0.5353,
+    0.7642,
+    0.6789,
+    0.7096,
+    0.4083
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 10.0,
+   "d_min": 0.39216525206615727,
+   "wall": [
+    0.3072,
+    0.7119,
+    0.6567,
+    0.3119,
+    0.7994,
+    0.5458,
+    0.7734,
+    0.681,
+    0.7101,
+    0.3779
+   ],
+   "active": [
+    6,
+    5,
+    5,
+    1,
+    4,
+    6,
+    6,
+    6,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 10.2,
+   "d_min": 0.41759408766074896,
+   "wall": [
+    0.3096,
+    0.7071,
+    0.6457,
+    0.3346,
+    0.7874,
+    0.5145,
+    0.7608,
+    0.6745,
+    0.7168,
+    0.3469
+   ],
+   "active": [
+    0,
+    0,
+    4,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 10.4,
+   "d_min": 0.41506924514135507,
+   "wall": [
+    0.3119,
+    0.703,
+    0.6599,
+    0.3473,
+    0.7755,
+    0.4531,
+    0.7483,
+    0.6681,
+    0.72,
+    0.3227
+   ],
+   "active": [
+    3,
+    3,
+    0,
+    2,
+    3,
+    0,
+    2,
+    3,
+    2,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 10.6,
+   "d_min": 0.4090252935089282,
+   "wall": [
+    0.3142,
+    0.6983,
+    0.6742,
+    0.3564,
+    0.7557,
+    0.4054,
+    0.7483,
+    0.6629,
+    0.7167,
+    0.3085
+   ],
+   "active": [
+    0,
+    0,
+    4,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 10.8,
+   "d_min": 0.40342416080241056,
+   "wall": [
+    0.3164,
+    0.6935,
+    0.6769,
+    0.3667,
+    0.736,
+    0.3804,
+    0.7483,
+    0.6578,
+    0.7076,
+    0.3063
+   ],
+   "active": [
+    5,
+    4,
+    0,
+    1,
+    3,
+    2,
+    3,
+    3,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 11.0,
+   "d_min": 0.40061599353031024,
+   "wall": [
+    0.3186,
+    0.6892,
+    0.6796,
+    0.3832,
+    0.7257,
+    0.3735,
+    0.7483,
+    0.6544,
+    0.6942,
+    0.3164
+   ],
+   "active": [
+    0,
+    0,
+    3,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 11.2,
+   "d_min": 0.3699804043354476,
+   "wall": [
+    0.3209,
+    0.6849,
+    0.6772,
+    0.4124,
+    0.7154,
+    0.3776,
+    0.7483,
+    0.651,
+    0.6807,
+    0.337
+   ],
+   "active": [
+    5,
+    5,
+    3,
+    1,
+    3,
+    1,
+    4,
+    3,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 11.4,
+   "d_min": 0.3709830149018344,
+   "wall": [
+    0.323,
+    0.6805,
+    0.6477,
+    0.4528,
+    0.6881,
+    0.3886,
+    0.7385,
+    0.6463,
+    0.6604,
+    0.3661
+   ],
+   "active": [
+    0,
+    0,
+    3,
+    0,
+    2,
+    2,
+    1,
+    2,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 11.6,
+   "d_min": 0.33794807290150286,
+   "wall": [
+    0.3252,
+    0.6761,
+    0.6033,
+    0.4987,
+    0.6609,
+    0.4077,
+    0.7287,
+    0.6416,
+    0.6335,
+    0.4012
+   ],
+   "active": [
+    6,
+    4,
+    4,
+    0,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 11.8,
+   "d_min": 0.40012287316334044,
+   "wall": [
+    0.2921,
+    0.6719,
+    0.5966,
+    0.5388,
+    0.6896,
+    0.4333,
+    0.7232,
+    0.6437,
+    0.6052,
+    0.4379
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 12.0,
+   "d_min": 0.40155044010009155,
+   "wall": [
+    0.2235,
+    0.6677,
+    0.6023,
+    0.5602,
+    0.7187,
+    0.4654,
+    0.7096,
+    0.6459,
+    0.5795,
+    0.4855
+   ],
+   "active": [
+    4,
+    4,
+    5,
+    1,
+    5,
+    0,
+    3,
+    5,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 12.2,
+   "d_min": 0.3853843259699846,
+   "wall": [
+    0.1648,
+    0.6643,
+    0.6066,
+    0.5617,
+    0.7036,
+    0.4907,
+    0.7015,
+    0.645,
+    0.5587,
+    0.5326
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 12.4,
+   "d_min": 0.39543750799074756,
+   "wall": [
+    0.1384,
+    0.6612,
+    0.6108,
+    0.5491,
+    0.6885,
+    0.4862,
+    0.7015,
+    0.6443,
+    0.5425,
+    0.574
+   ],
+   "active": [
+    6,
+    6,
+    6,
+    1,
+    6,
+    6,
+    6,
+    6,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 12.6,
+   "d_min": 0.41142413655274107,
+   "wall": [
+    0.1458,
+    0.6581,
+    0.6147,
+    0.5306,
+    0.6962,
+    0.4702,
+    0.6957,
+    0.6452,
+    0.5311,
+    0.6095
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 12.8,
+   "d_min": 0.422662956723666,
+   "wall": [
+    0.1578,
+    0.655,
+    0.6187,
+    0.5138,
+    0.7339,
+    0.4632,
+    0.6778,
+    0.6464,
+    0.5248,
+    0.6405
+   ],
+   "active": [
+    3,
+    4,
+    3,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 13.0,
+   "d_min": 0.4009149302350065,
+   "wall": [
+    0.1617,
+    0.652,
+    0.6054,
+    0.5016,
+    0.8012,
+    0.4704,
+    0.6509,
+    0.6468,
+    0.5226,
+    0.6491
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 13.2,
+   "d_min": 0.43713473661226726,
+   "wall": [
+    0.1657,
+    0.6489,
+    0.5781,
+    0.491,
+    0.8383,
+    0.4838,
+    0.6249,
+    0.6472,
+    0.5282,
+    0.6455
+   ],
+   "active": [
+    3,
+    4,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 13.4,
+   "d_min": 0.44314077256192574,
+   "wall": [
+    0.1729,
+    0.646,
+    0.5591,
+    0.4823,
+    0.8176,
+    0.502,
+    0.6051,
+    0.648,
+    0.5415,
+    0.6466
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 13.6,
+   "d_min": 0.41754034476283575,
+   "wall": [
+    0.1802,
+    0.643,
+    0.554,
+    0.4798,
+    0.7968,
+    0.5201,
+    0.5907,
+    0.6489,
+    0.5733,
+    0.6538
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    0,
+    4,
+    1,
+    1,
+    4,
+    1,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 13.8,
+   "d_min": 0.39374508485734255,
+   "wall": [
+    0.1857,
+    0.6402,
+    0.5629,
+    0.4832,
+    0.8017,
+    0.5341,
+    0.5804,
+    0.6495,
+    0.602,
+    0.6579
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 14.0,
+   "d_min": 0.40004524312285344,
+   "wall": [
+    0.1913,
+    0.6374,
+    0.5719,
+    0.5037,
+    0.8065,
+    0.529,
+    0.5659,
+    0.6502,
+    0.6274,
+    0.6516
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    1,
+    4,
+    1,
+    1,
+    4,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 14.2,
+   "d_min": 0.4355126374636023,
+   "wall": [
+    0.1974,
+    0.6354,
+    0.5744,
+    0.5316,
+    0.8002,
+    0.5086,
+    0.5396,
+    0.6509,
+    0.6335,
+    0.6404
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 14.4,
+   "d_min": 0.42936103249791835,
+   "wall": [
+    0.2035,
+    0.6336,
+    0.576,
+    0.5603,
+    0.7938,
+    0.498,
+    0.5051,
+    0.6516,
+    0.6343,
+    0.6339
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    1,
+    4,
+    1,
+    1,
+    4,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 14.6,
+   "d_min": 0.42534331565568606,
+   "wall": [
+    0.2097,
+    0.6319,
+    0.5807,
+    0.5891,
+    0.7925,
+    0.4987,
+    0.471,
+    0.6522,
+    0.6373,
+    0.6356
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 14.8,
+   "d_min": 0.4213279078748243,
+   "wall": [
+    0.216,
+    0.6302,
+    0.5854,
+    0.618,
+    0.7915,
+    0.5032,
+    0.4414,
+    0.6529,
+    0.6419,
+    0.6441
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    1,
+    4,
+    1,
+    1,
+    4,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 15.0,
+   "d_min": 0.4152314285070036,
+   "wall": [
+    0.2223,
+    0.6286,
+    0.5886,
+    0.6469,
+    0.7886,
+    0.5068,
+    0.4186,
+    0.6535,
+    0.6486,
+    0.6586
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 15.2,
+   "d_min": 0.4091354070742164,
+   "wall": [
+    0.2286,
+    0.6269,
+    0.5917,
+    0.6659,
+    0.7861,
+    0.5079,
+    0.401,
+    0.6542,
+    0.6536,
+    0.6784
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    1,
+    4,
+    1,
+    1,
+    4,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 15.4,
+   "d_min": 0.4041591436904634,
+   "wall": [
+    0.2347,
+    0.6253,
+    0.5955,
+    0.6644,
+    0.7846,
+    0.5065,
+    0.3892,
+    0.6548,
+    0.6524,
+    0.7026
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 15.6,
+   "d_min": 0.39918297192265884,
+   "wall": [
+    0.2408,
+    0.6237,
+    0.5992,
+    0.6605,
+    0.7831,
+    0.5022,
+    0.384,
+    0.6555,
+    0.6438,
+    0.7303
+   ],
+   "active": [
+    4,
+    4,
+    4,
+    0,
+    4,
+    1,
+    1,
+    4,
+    1,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 15.8,
+   "d_min": 0.38938957375361877,
+   "wall": [
+    0.2468,
+    0.6221,
+    0.6025,
+    0.6536,
+    0.7872,
+    0.4958,
+    0.3865,
+    0.6561,
+    0.6348,
+    0.7613
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 16.0,
+   "d_min": 0.39824233968187406,
+   "wall": [
+    0.2528,
+    0.6205,
+    0.6058,
+    0.6488,
+    0.8225,
+    0.4767,
+    0.3897,
+    0.6567,
+    0.6317,
+    0.7965
+   ],
+   "active": [
+    3,
+    4,
+    3,
+    0,
+    1,
+    1,
+    1,
+    3,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 16.2,
+   "d_min": 0.4006313401376255,
+   "wall": [
+    0.2586,
+    0.619,
+    0.5843,
+    0.6473,
+    0.8139,
+    0.4519,
+    0.3895,
+    0.6569,
+    0.6358,
+    0.8257
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 16.4,
+   "d_min": 0.4060722105548568,
+   "wall": [
+    0.2644,
+    0.6179,
+    0.5392,
+    0.647,
+    0.7629,
+    0.4425,
+    0.3967,
+    0.6573,
+    0.6471,
+    0.8076
+   ],
+   "active": [
+    3,
+    4,
+    2,
+    1,
+    3,
+    1,
+    0,
+    4,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 16.6,
+   "d_min": 0.38723608389164726,
+   "wall": [
+    0.27,
+    0.6174,
+    0.4869,
+    0.6389,
+    0.7413,
+    0.4403,
+    0.4304,
+    0.6396,
+    0.6649,
+    0.7896
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 16.8,
+   "d_min": 0.40099438543009186,
+   "wall": [
+    0.2683,
+    0.6118,
+    0.4522,
+    0.6284,
+    0.7388,
+    0.4441,
+    0.4688,
+    0.6094,
+    0.6874,
+    0.7739
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 17.0,
+   "d_min": 0.3907241178046216,
+   "wall": [
+    0.2576,
+    0.6002,
+    0.4517,
+    0.6223,
+    0.7367,
+    0.4522,
+    0.5078,
+    0.5853,
+    0.7139,
+    0.7622
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 17.2,
+   "d_min": 0.3726328303515206,
+   "wall": [
+    0.2545,
+    0.5959,
+    0.4607,
+    0.6251,
+    0.737,
+    0.4649,
+    0.5467,
+    0.5701,
+    0.7427,
+    0.7565
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 17.4,
+   "d_min": 0.4000949705706973,
+   "wall": [
+    0.2553,
+    0.5782,
+    0.4701,
+    0.6355,
+    0.7248,
+    0.4807,
+    0.5829,
+    0.5616,
+    0.7765,
+    0.7591
+   ],
+   "active": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 17.6,
+   "d_min": 0.4072482963475601,
+   "wall": [
+    0.2449,
+    0.5458,
+    0.4934,
+    0.6517,
+    0.7011,
+    0.5007,
+    0.6165,
+    0.5472,
+    0.8229,
+    0.7738
+   ],
+   "active": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 17.8,
+   "d_min": 0.40032802956548913,
+   "wall": [
+    0.2312,
+    0.5206,
+    0.535,
+    0.6726,
+    0.6812,
+    0.5281,
+    0.648,
+    0.5331,
+    0.7818,
+    0.7868
+   ],
+   "active": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 18.0,
+   "d_min": 0.38398509950898213,
+   "wall": [
+    0.2278,
+    0.5155,
+    0.5814,
+    0.6974,
+    0.6656,
+    0.5529,
+    0.6777,
+    0.5248,
+    0.7223,
+    0.7802
+   ],
+   "active": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 18.2,
+   "d_min": 0.40007117132693915,
+   "wall": [
+    0.2085,
+    0.5694,
+    0.6237,
+    0.7253,
+    0.6526,
+    0.5644,
+    0.6815,
+    0.5117,
+    0.6497,
+    0.7545
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 18.4,
+   "d_min": 0.40238664579853684,
+   "wall": [
+    0.1762,
+    0.6708,
+    0.6614,
+    0.7571,
+    0.6444,
+    0.565,
+    0.6774,
+    0.484,
+    0.5713,
+    0.7175
+   ],
+   "active": [
+    1,
+    1,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 18.6,
+   "d_min": 0.4147139018856406,
+   "wall": [
+    0.1641,
+    0.7783,
+    0.6892,
+    0.7928,
+    0.6452,
+    0.5624,
+    0.6664,
+    0.452,
+    0.4924,
+    0.6681
+   ],
+   "active": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 18.8,
+   "d_min": 0.4131757392142684,
+   "wall": [
+    0.1873,
+    0.7744,
+    0.7079,
+    0.8306,
+    0.6538,
+    0.5654,
+    0.6542,
+    0.4289,
+    0.4189,
+    0.6114
+   ],
+   "active": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 19.0,
+   "d_min": 0.40278632072546927,
+   "wall": [
+    0.2307,
+    0.7239,
+    0.7122,
+    0.8141,
+    0.6691,
+    0.575,
+    0.6479,
+    0.4138,
+    0.3571,
+    0.5555
+   ],
+   "active": [
+    0,
+    3,
+    2,
+    0,
+    1,
+    1,
+    1,
+    2,
+    0,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 19.2,
+   "d_min": 0.3921347392334615,
+   "wall": [
+    0.2783,
+    0.7204,
+    0.7016,
+    0.796,
+    0.6882,
+    0.5905,
+    0.6504,
+    0.4079,
+    0.3144,
+    0.5015
+   ],
+   "active": [
+    2,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 19.4,
+   "d_min": 0.40001185933704286,
+   "wall": [
+    0.3109,
+    0.7295,
+    0.6723,
+    0.7808,
+    0.7001,
+    0.6113,
+    0.6595,
+    0.404,
+    0.295,
+    0.4532
+   ],
+   "active": [
+    3,
+    4,
+    4,
+    0,
+    4,
+    1,
+    1,
+    3,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 19.6,
+   "d_min": 0.4197294530130267,
+   "wall": [
+    0.3223,
+    0.7335,
+    0.6338,
+    0.7702,
+    0.7074,
+    0.6371,
+    0.6744,
+    0.4001,
+    0.2957,
+    0.4144
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 19.8,
+   "d_min": 0.42466189477617583,
+   "wall": [
+    0.3242,
+    0.7375,
+    0.609,
+    0.7657,
+    0.71,
+    0.6681,
+    0.6914,
+    0.4006,
+    0.3068,
+    0.3848
+   ],
+   "active": [
+    3,
+    3,
+    0,
+    0,
+    3,
+    1,
+    1,
+    3,
+    0,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 20.0,
+   "d_min": 0.4331872614279966,
+   "wall": [
+    0.3244,
+    0.7426,
+    0.5993,
+    0.7687,
+    0.7112,
+    0.709,
+    0.7085,
+    0.3984,
+    0.3241,
+    0.3642
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 20.2,
+   "d_min": 0.4397907486047578,
+   "wall": [
+    0.3246,
+    0.7471,
+    0.5972,
+    0.783,
+    0.7148,
+    0.7661,
+    0.7279,
+    0.3891,
+    0.3376,
+    0.3516
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 20.4,
+   "d_min": 0.4198293477304927,
+   "wall": [
+    0.326,
+    0.7508,
+    0.5942,
+    0.8099,
+    0.7217,
+    0.8215,
+    0.7526,
+    0.3776,
+    0.3486,
+    0.3455
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 20.6,
+   "d_min": 0.402164437425939,
+   "wall": [
+    0.3279,
+    0.7545,
+    0.5882,
+    0.8431,
+    0.7239,
+    0.753,
+    0.7854,
+    0.3664,
+    0.356,
+    0.3445
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 20.8,
+   "d_min": 0.40000001649136857,
+   "wall": [
+    0.3293,
+    0.7584,
+    0.5792,
+    0.8804,
+    0.725,
+    0.6753,
+    0.8226,
+    0.3589,
+    0.3597,
+    0.3468
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 21.0,
+   "d_min": 0.4100701876266618,
+   "wall": [
+    0.3308,
+    0.7623,
+    0.5693,
+    0.9148,
+    0.7259,
+    0.5944,
+    0.8166,
+    0.3585,
+    0.361,
+    0.3513
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 21.2,
+   "d_min": 0.4231231337805136,
+   "wall": [
+    0.3323,
+    0.766,
+    0.5604,
+    0.9399,
+    0.7265,
+    0.5154,
+    0.7986,
+    0.3676,
+    0.3611,
+    0.3566
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 21.4,
+   "d_min": 0.4333095965469529,
+   "wall": [
+    0.3339,
+    0.7698,
+    0.5482,
+    0.9296,
+    0.7272,
+    0.4451,
+    0.7825,
+    0.387,
+    0.36,
+    0.3617
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 21.6,
+   "d_min": 0.43871814840875495,
+   "wall": [
+    0.3354,
+    0.7735,
+    0.5416,
+    0.9242,
+    0.7279,
+    0.39,
+    0.7766,
+    0.4162,
+    0.3574,
+    0.3663
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 21.8,
+   "d_min": 0.4383181580456984,
+   "wall": [
+    0.3369,
+    0.777,
+    0.5422,
+    0.9284,
+    0.7286,
+    0.3501,
+    0.7823,
+    0.4501,
+    0.3528,
+    0.3698
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    3,
+    2,
+    2,
+    2,
+    0,
+    3,
+    2
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 22.0,
+   "d_min": 0.4333898039966765,
+   "wall": [
+    0.3383,
+    0.7795,
+    0.5441,
+    0.9425,
+    0.7293,
+    0.3247,
+    0.8022,
+    0.4835,
+    0.3464,
+    0.3723
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 22.2,
+   "d_min": 0.4241918962208137,
+   "wall": [
+    0.3398,
+    0.782,
+    0.5493,
+    0.9445,
+    0.73,
+    0.3137,
+    0.8362,
+    0.5265,
+    0.3406,
+    0.3742
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    3,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 22.4,
+   "d_min": 0.41014410276991775,
+   "wall": [
+    0.3412,
+    0.7819,
+    0.558,
+    0.9193,
+    0.7307,
+    0.31,
+    0.8814,
+    0.5675,
+    0.3367,
+    0.3758
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 22.6,
+   "d_min": 0.3958296519078784,
+   "wall": [
+    0.3431,
+    0.7768,
+    0.57,
+    0.8904,
+    0.7313,
+    0.31,
+    0.9075,
+    0.6023,
+    0.3356,
+    0.3772
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 22.8,
+   "d_min": 0.400001025837046,
+   "wall": [
+    0.3453,
+    0.7718,
+    0.5847,
+    0.8565,
+    0.732,
+    0.313,
+    0.8655,
+    0.6317,
+    0.3369,
+    0.3806
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 23.0,
+   "d_min": 0.3951463789069209,
+   "wall": [
+    0.3475,
+    0.7668,
+    0.6021,
+    0.8194,
+    0.7322,
+    0.317,
+    0.8197,
+    0.6404,
+    0.3371,
+    0.3863
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    0,
+    1,
+    2,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 23.2,
+   "d_min": 0.40000000557028614,
+   "wall": [
+    0.3497,
+    0.7619,
+    0.6242,
+    0.7713,
+    0.7323,
+    0.3208,
+    0.7658,
+    0.6385,
+    0.3368,
+    0.3913
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 23.4,
+   "d_min": 0.4001025315421452,
+   "wall": [
+    0.3519,
+    0.757,
+    0.6414,
+    0.7186,
+    0.7318,
+    0.3242,
+    0.6988,
+    0.6422,
+    0.3283,
+    0.3944
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    0,
+    1,
+    2,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 23.6,
+   "d_min": 0.3957327842442713,
+   "wall": [
+    0.354,
+    0.7523,
+    0.6453,
+    0.688,
+    0.7303,
+    0.3269,
+    0.6524,
+    0.6526,
+    0.3096,
+    0.3953
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 23.8,
+   "d_min": 0.4065597443400076,
+   "wall": [
+    0.3562,
+    0.7478,
+    0.6403,
+    0.6818,
+    0.7288,
+    0.3286,
+    0.637,
+    0.668,
+    0.2913,
+    0.3942
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 24.0,
+   "d_min": 0.4099043032657772,
+   "wall": [
+    0.3583,
+    0.744,
+    0.6357,
+    0.6969,
+    0.7274,
+    0.3293,
+    0.6467,
+    0.6771,
+    0.2786,
+    0.3916
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 24.2,
+   "d_min": 0.4089418265184442,
+   "wall": [
+    0.3604,
+    0.7404,
+    0.6384,
+    0.7271,
+    0.7259,
+    0.3291,
+    0.6789,
+    0.673,
+    0.2732,
+    0.3882
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 24.4,
+   "d_min": 0.4053015209357065,
+   "wall": [
+    0.3625,
+    0.7368,
+    0.6476,
+    0.7661,
+    0.7245,
+    0.3284,
+    0.7259,
+    0.6619,
+    0.2747,
+    0.3845
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 24.6,
+   "d_min": 0.4014334790200815,
+   "wall": [
+    0.3646,
+    0.7332,
+    0.6626,
+    0.8085,
+    0.7231,
+    0.3275,
+    0.7796,
+    0.6551,
+    0.2816,
+    0.3809
+   ],
+   "active": [
+    2,
+    2,
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 24.8,
+   "d_min": 0.39859212248949527,
+   "wall": [
+    0.3666,
+    0.7297,
+    0.6829,
+    0.85,
+    0.7218,
+    0.3267,
+    0.8332,
+    0.6559,
+    0.2919,
+    0.3779
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 25.0,
+   "d_min": 0.40000000405495345,
+   "wall": [
+    0.3686,
+    0.7262,
+    0.7072,
+    0.8871,
+    0.7204,
+    0.3264,
+    0.8819,
+    0.6637,
+    0.3039,
+    0.3756
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 25.2,
+   "d_min": 0.40000000164364885,
+   "wall": [
+    0.371,
+    0.7228,
+    0.7333,
+    0.9172,
+    0.7191,
+    0.3267,
+    0.9227,
+    0.6785,
+    0.3158,
+    0.3748
+   ],
+   "active": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 25.4,
+   "d_min": 0.40178827537541084,
+   "wall": [
+    0.3737,
+    0.7194,
+    0.7669,
+    0.9398,
+    0.7177,
+    0.327,
+    0.9542,
+    0.6987,
+    0.3267,
+    0.3752
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 25.6,
+   "d_min": 0.3994200065678529,
+   "wall": [
+    0.3763,
+    0.7161,
+    0.8189,
+    0.9329,
+    0.7164,
+    0.3271,
+    0.9692,
+    0.7222,
+    0.3358,
+    0.3759
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 25.8,
+   "d_min": 0.4000000034903428,
+   "wall": [
+    0.3789,
+    0.7128,
+    0.7688,
+    0.9232,
+    0.7151,
+    0.3272,
+    0.955,
+    0.7475,
+    0.3431,
+    0.3765
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 26.0,
+   "d_min": 0.4056791631030369,
+   "wall": [
+    0.3814,
+    0.7096,
+    0.6989,
+    0.9189,
+    0.7139,
+    0.3273,
+    0.9476,
+    0.7762,
+    0.3487,
+    0.3769
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 26.2,
+   "d_min": 0.4095275933925567,
+   "wall": [
+    0.3839,
+    0.7066,
+    0.619,
+    0.9187,
+    0.7126,
+    0.3272,
+    0.9453,
+    0.8103,
+    0.3524,
+    0.3769
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 26.4,
+   "d_min": 0.4064778264207718,
+   "wall": [
+    0.3864,
+    0.7042,
+    0.5376,
+    0.9211,
+    0.7114,
+    0.3267,
+    0.9467,
+    0.81,
+    0.3544,
+    0.3766
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 26.6,
+   "d_min": 0.40351613185551993,
+   "wall": [
+    0.3889,
+    0.7019,
+    0.4618,
+    0.925,
+    0.7102,
+    0.326,
+    0.9504,
+    0.7919,
+    0.3549,
+    0.3762
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 26.8,
+   "d_min": 0.401250105678428,
+   "wall": [
+    0.3913,
+    0.6996,
+    0.3968,
+    0.9297,
+    0.709,
+    0.3251,
+    0.9551,
+    0.7741,
+    0.3543,
+    0.3756
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 27.0,
+   "d_min": 0.3992069847214285,
+   "wall": [
+    0.3937,
+    0.6973,
+    0.3446,
+    0.9346,
+    0.708,
+    0.3242,
+    0.9619,
+    0.7583,
+    0.3529,
+    0.3751
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 27.2,
+   "d_min": 0.3975060082800388,
+   "wall": [
+    0.396,
+    0.6951,
+    0.3044,
+    0.9421,
+    0.6994,
+    0.3234,
+    0.9704,
+    0.7501,
+    0.3509,
+    0.3748
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 27.4,
+   "d_min": 0.40000210373106343,
+   "wall": [
+    0.404,
+    0.6879,
+    0.2769,
+    0.9432,
+    0.6737,
+    0.3232,
+    0.9664,
+    0.7508,
+    0.3484,
+    0.3747
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    1,
+    2,
+    2,
+    2,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 27.6,
+   "d_min": 0.4000034817197459,
+   "wall": [
+    0.4227,
+    0.6762,
+    0.2601,
+    0.9298,
+    0.6385,
+    0.3237,
+    0.9601,
+    0.7655,
+    0.3457,
+    0.3749
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 27.8,
+   "d_min": 0.40004658328324477,
+   "wall": [
+    0.4441,
+    0.6691,
+    0.2513,
+    0.9119,
+    0.6036,
+    0.3242,
+    0.9559,
+    0.7964,
+    0.3422,
+    0.3754
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    2,
+    0,
+    1,
+    1,
+    2,
+    2,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 28.0,
+   "d_min": 0.4068599813675881,
+   "wall": [
+    0.4618,
+    0.6686,
+    0.2486,
+    0.8925,
+    0.5737,
+    0.3245,
+    0.954,
+    0.8488,
+    0.3377,
+    0.3759
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 28.2,
+   "d_min": 0.41011280875983724,
+   "wall": [
+    0.4691,
+    0.6705,
+    0.25,
+    0.8735,
+    0.5501,
+    0.3246,
+    0.9538,
+    0.914,
+    0.334,
+    0.3762
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0,
+    2,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 28.4,
+   "d_min": 0.40764984172007174,
+   "wall": [
+    0.4648,
+    0.6687,
+    0.2541,
+    0.8576,
+    0.5312,
+    0.3243,
+    0.9548,
+    0.829,
+    0.3315,
+    0.3761
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 28.6,
+   "d_min": 0.39744204635462627,
+   "wall": [
+    0.4586,
+    0.6538,
+    0.2595,
+    0.846,
+    0.5169,
+    0.324,
+    0.9568,
+    0.7251,
+    0.3306,
+    0.3758
+   ],
+   "active": [
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 28.8,
+   "d_min": 0.37214930330062324,
+   "wall": [
+    0.4115,
+    0.6396,
+    0.2652,
+    0.8418,
+    0.5072,
+    0.3236,
+    0.9594,
+    0.6248,
+    0.3313,
+    0.3754
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 29.0,
+   "d_min": 0.4000000007432598,
+   "wall": [
+    0.3087,
+    0.631,
+    0.2708,
+    0.8453,
+    0.5027,
+    0.3235,
+    0.9621,
+    0.5273,
+    0.3333,
+    0.3749
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 29.2,
+   "d_min": 0.4014873272170508,
+   "wall": [
+    0.241,
+    0.6254,
+    0.2756,
+    0.8551,
+    0.5028,
+    0.3238,
+    0.9648,
+    0.4501,
+    0.3364,
+    0.3746
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 29.4,
+   "d_min": 0.3989949016813343,
+   "wall": [
+    0.2433,
+    0.6228,
+    0.2792,
+    0.8695,
+    0.504,
+    0.3241,
+    0.9671,
+    0.3871,
+    0.3396,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 29.6,
+   "d_min": 0.40000002278095276,
+   "wall": [
+    0.2574,
+    0.6201,
+    0.2817,
+    0.886,
+    0.5051,
+    0.3242,
+    0.969,
+    0.3446,
+    0.3425,
+    0.3746
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 29.8,
+   "d_min": 0.40006659935090566,
+   "wall": [
+    0.2552,
+    0.6163,
+    0.2831,
+    0.9028,
+    0.5088,
+    0.3242,
+    0.9705,
+    0.32,
+    0.3451,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 30.0,
+   "d_min": 0.3986777639579975,
+   "wall": [
+    0.2514,
+    0.6085,
+    0.2837,
+    0.9179,
+    0.5194,
+    0.3242,
+    0.9715,
+    0.3098,
+    0.3474,
+    0.3749
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 30.2,
+   "d_min": 0.4000000213685028,
+   "wall": [
+    0.2532,
+    0.597,
+    0.2837,
+    0.9305,
+    0.5354,
+    0.3242,
+    0.9709,
+    0.309,
+    0.3491,
+    0.3749
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 30.4,
+   "d_min": 0.4024757750329309,
+   "wall": [
+    0.2638,
+    0.5866,
+    0.2833,
+    0.9402,
+    0.5653,
+    0.3242,
+    0.9706,
+    0.3154,
+    0.3506,
+    0.3748
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 30.6,
+   "d_min": 0.39988352548022266,
+   "wall": [
+    0.2829,
+    0.5777,
+    0.2827,
+    0.9402,
+    0.5896,
+    0.3242,
+    0.9705,
+    0.3258,
+    0.3515,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 30.8,
+   "d_min": 0.40000006390168485,
+   "wall": [
+    0.3073,
+    0.5706,
+    0.2819,
+    0.9356,
+    0.611,
+    0.324,
+    0.9706,
+    0.3378,
+    0.3518,
+    0.3746
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 31.0,
+   "d_min": 0.3975889687117328,
+   "wall": [
+    0.3356,
+    0.5669,
+    0.2812,
+    0.9333,
+    0.6314,
+    0.3237,
+    0.9709,
+    0.3496,
+    0.3516,
+    0.3746
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 31.2,
+   "d_min": 0.39910144820108745,
+   "wall": [
+    0.3576,
+    0.5695,
+    0.2806,
+    0.9328,
+    0.6521,
+    0.3233,
+    0.9712,
+    0.3599,
+    0.3513,
+    0.3746
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 31.4,
+   "d_min": 0.4000000046533662,
+   "wall": [
+    0.3865,
+    0.5764,
+    0.2801,
+    0.9336,
+    0.6576,
+    0.3232,
+    0.9715,
+    0.3682,
+    0.3512,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 31.6,
+   "d_min": 0.40116485637713367,
+   "wall": [
+    0.4137,
+    0.5853,
+    0.2798,
+    0.9351,
+    0.6601,
+    0.3234,
+    0.9714,
+    0.374,
+    0.3516,
+    0.3744
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 31.8,
+   "d_min": 0.3992236840671738,
+   "wall": [
+    0.4333,
+    0.5999,
+    0.2795,
+    0.9368,
+    0.6644,
+    0.3236,
+    0.9712,
+    0.3776,
+    0.3518,
+    0.3744
+   ],
+   "active": [
+    1,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 32.0,
+   "d_min": 0.4000000249177736,
+   "wall": [
+    0.4495,
+    0.6016,
+    0.2794,
+    0.9387,
+    0.6716,
+    0.3236,
+    0.9711,
+    0.3794,
+    0.3517,
+    0.3744
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 32.2,
+   "d_min": 0.40316627308834424,
+   "wall": [
+    0.4607,
+    0.5984,
+    0.2794,
+    0.9403,
+    0.6819,
+    0.3235,
+    0.971,
+    0.3799,
+    0.3514,
+    0.3745
+   ],
+   "active": [
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "infeasible",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 32.4,
+   "d_min": 0.40267495310398527,
+   "wall": [
+    0.466,
+    0.5964,
+    0.2794,
+    0.9416,
+    0.6784,
+    0.3232,
+    0.9709,
+    0.3795,
+    0.351,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 32.6,
+   "d_min": 0.4000000076557909,
+   "wall": [
+    0.4878,
+    0.5944,
+    0.2794,
+    0.9426,
+    0.6649,
+    0.3231,
+    0.9709,
+    0.3785,
+    0.3506,
+    0.3745
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 32.8,
+   "d_min": 0.4012296049176705,
+   "wall": [
+    0.5268,
+    0.5921,
+    0.2795,
+    0.9433,
+    0.6476,
+    0.3231,
+    0.9709,
+    0.3771,
+    0.3505,
+    0.3744
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 33.0,
+   "d_min": 0.40151025835580023,
+   "wall": [
+    0.5787,
+    0.5899,
+    0.2796,
+    0.9437,
+    0.6394,
+    0.3231,
+    0.971,
+    0.3758,
+    0.3504,
+    0.3742
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 33.2,
+   "d_min": 0.40000007794672826,
+   "wall": [
+    0.632,
+    0.5879,
+    0.2797,
+    0.9438,
+    0.641,
+    0.323,
+    0.971,
+    0.3745,
+    0.3501,
+    0.3741
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 33.4,
+   "d_min": 0.399909555320636,
+   "wall": [
+    0.6708,
+    0.5859,
+    0.2797,
+    0.9438,
+    0.6494,
+    0.3229,
+    0.971,
+    0.3735,
+    0.3498,
+    0.3741
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 33.6,
+   "d_min": 0.39907515897760454,
+   "wall": [
+    0.6515,
+    0.584,
+    0.2798,
+    0.9437,
+    0.6638,
+    0.3228,
+    0.971,
+    0.3727,
+    0.3496,
+    0.3741
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 33.8,
+   "d_min": 0.399412298772045,
+   "wall": [
+    0.6423,
+    0.5821,
+    0.2798,
+    0.9435,
+    0.6834,
+    0.3229,
+    0.9711,
+    0.3721,
+    0.3497,
+    0.3742
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "infeasible",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 34.0,
+   "d_min": 0.4000000312325743,
+   "wall": [
+    0.6376,
+    0.5801,
+    0.2799,
+    0.9433,
+    0.7075,
+    0.323,
+    0.9711,
+    0.3718,
+    0.35,
+    0.3743
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 34.2,
+   "d_min": 0.401535412771522,
+   "wall": [
+    0.631,
+    0.5742,
+    0.2799,
+    0.9431,
+    0.7348,
+    0.3231,
+    0.9711,
+    0.3717,
+    0.3504,
+    0.3745
+   ],
+   "active": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 34.4,
+   "d_min": 0.3995848623524658,
+   "wall": [
+    0.6241,
+    0.5678,
+    0.2799,
+    0.9429,
+    0.7616,
+    0.3231,
+    0.9711,
+    0.3716,
+    0.3507,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 34.6,
+   "d_min": 0.4000000079788199,
+   "wall": [
+    0.6222,
+    0.5647,
+    0.2799,
+    0.9428,
+    0.786,
+    0.3232,
+    0.9711,
+    0.3717,
+    0.3509,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 34.8,
+   "d_min": 0.40412142770581616,
+   "wall": [
+    0.6274,
+    0.568,
+    0.2799,
+    0.9427,
+    0.8064,
+    0.3234,
+    0.9711,
+    0.3719,
+    0.3512,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 35.0,
+   "d_min": 0.40189587944223415,
+   "wall": [
+    0.639,
+    0.5786,
+    0.2798,
+    0.9426,
+    0.8221,
+    0.3235,
+    0.9711,
+    0.372,
+    0.3514,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 35.2,
+   "d_min": 0.40000029003201204,
+   "wall": [
+    0.6574,
+    0.5948,
+    0.2798,
+    0.9426,
+    0.8315,
+    0.3234,
+    0.9711,
+    0.3722,
+    0.3513,
+    0.3744
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 35.4,
+   "d_min": 0.39991857422672966,
+   "wall": [
+    0.6808,
+    0.6151,
+    0.2798,
+    0.9426,
+    0.8336,
+    0.3233,
+    0.9711,
+    0.3723,
+    0.3508,
+    0.3743
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 35.6,
+   "d_min": 0.4004395319472792,
+   "wall": [
+    0.7077,
+    0.6385,
+    0.2798,
+    0.9426,
+    0.8279,
+    0.323,
+    0.9711,
+    0.3724,
+    0.3502,
+    0.3742
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 35.8,
+   "d_min": 0.3992063306004226,
+   "wall": [
+    0.7363,
+    0.6563,
+    0.2798,
+    0.9426,
+    0.8142,
+    0.3229,
+    0.9711,
+    0.3725,
+    0.35,
+    0.3741
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 36.0,
+   "d_min": 0.40000002127832446,
+   "wall": [
+    0.7672,
+    0.6633,
+    0.2798,
+    0.9426,
+    0.7898,
+    0.3231,
+    0.9711,
+    0.3725,
+    0.3502,
+    0.3742
+   ],
+   "active": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 36.2,
+   "d_min": 0.40086211600556104,
+   "wall": [
+    0.803,
+    0.6621,
+    0.2798,
+    0.9426,
+    0.7529,
+    0.3232,
+    0.9711,
+    0.3726,
+    0.3505,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 36.4,
+   "d_min": 0.39898392274839434,
+   "wall": [
+    0.8295,
+    0.6616,
+    0.2798,
+    0.9427,
+    0.7046,
+    0.3233,
+    0.9711,
+    0.3726,
+    0.3508,
+    0.3749
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 36.6,
+   "d_min": 0.40000000631499916,
+   "wall": [
+    0.8115,
+    0.667,
+    0.2798,
+    0.9427,
+    0.6484,
+    0.3235,
+    0.9711,
+    0.3726,
+    0.3512,
+    0.3751
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 36.8,
+   "d_min": 0.4050108756077217,
+   "wall": [
+    0.7949,
+    0.6788,
+    0.2798,
+    0.9427,
+    0.5765,
+    0.3237,
+    0.9711,
+    0.3726,
+    0.3518,
+    0.3751
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 37.0,
+   "d_min": 0.4087083415023929,
+   "wall": [
+    0.7832,
+    0.6973,
+    0.2798,
+    0.9427,
+    0.5119,
+    0.3239,
+    0.9711,
+    0.3725,
+    0.352,
+    0.3749
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 37.2,
+   "d_min": 0.4048490644692344,
+   "wall": [
+    0.7816,
+    0.7203,
+    0.2798,
+    0.9427,
+    0.4446,
+    0.3238,
+    0.9711,
+    0.3725,
+    0.3518,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 37.4,
+   "d_min": 0.401563483853875,
+   "wall": [
+    0.7906,
+    0.7453,
+    0.2798,
+    0.9427,
+    0.3921,
+    0.3236,
+    0.9711,
+    0.3725,
+    0.3513,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 37.6,
+   "d_min": 0.40000036963134505,
+   "wall": [
+    0.8081,
+    0.7702,
+    0.2798,
+    0.9427,
+    0.354,
+    0.3232,
+    0.9711,
+    0.3725,
+    0.3507,
+    0.3743
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 37.8,
+   "d_min": 0.3992724112909266,
+   "wall": [
+    0.8339,
+    0.7866,
+    0.2798,
+    0.9427,
+    0.3282,
+    0.3229,
+    0.9711,
+    0.3725,
+    0.35,
+    0.3741
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 38.0,
+   "d_min": 0.3979234178513539,
+   "wall": [
+    0.8616,
+    0.7869,
+    0.2798,
+    0.9427,
+    0.3115,
+    0.3227,
+    0.9711,
+    0.3725,
+    0.3496,
+    0.3742
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 38.2,
+   "d_min": 0.40000000140087416,
+   "wall": [
+    0.8894,
+    0.7704,
+    0.2798,
+    0.9427,
+    0.3047,
+    0.3229,
+    0.9711,
+    0.3725,
+    0.3498,
+    0.3743
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 38.4,
+   "d_min": 0.40000011225728455,
+   "wall": [
+    0.9102,
+    0.741,
+    0.2798,
+    0.9427,
+    0.305,
+    0.3233,
+    0.9711,
+    0.3725,
+    0.3506,
+    0.3745
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 38.6,
+   "d_min": 0.3998314377106064,
+   "wall": [
+    0.9149,
+    0.7035,
+    0.2798,
+    0.9427,
+    0.3098,
+    0.3237,
+    0.9711,
+    0.3725,
+    0.3512,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 38.8,
+   "d_min": 0.4001880436675354,
+   "wall": [
+    0.9063,
+    0.6614,
+    0.2798,
+    0.9427,
+    0.317,
+    0.3238,
+    0.9711,
+    0.3725,
+    0.3514,
+    0.3748
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 39.0,
+   "d_min": 0.40069339333991605,
+   "wall": [
+    0.9022,
+    0.614,
+    0.2798,
+    0.9427,
+    0.325,
+    0.3237,
+    0.9711,
+    0.3725,
+    0.3512,
+    0.3747
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 39.2,
+   "d_min": 0.4012112130428038,
+   "wall": [
+    0.9015,
+    0.563,
+    0.2798,
+    0.9427,
+    0.3326,
+    0.3235,
+    0.9711,
+    0.3725,
+    0.3507,
+    0.3746
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 39.4,
+   "d_min": 0.40098202955978934,
+   "wall": [
+    0.9031,
+    0.5112,
+    0.2798,
+    0.9427,
+    0.3389,
+    0.3232,
+    0.9711,
+    0.3725,
+    0.3501,
+    0.3744
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 39.6,
+   "d_min": 0.3988882108336644,
+   "wall": [
+    0.9059,
+    0.4563,
+    0.2798,
+    0.9427,
+    0.3433,
+    0.3229,
+    0.9711,
+    0.3725,
+    0.3495,
+    0.3742
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 39.8,
+   "d_min": 0.39748679738436676,
+   "wall": [
+    0.9087,
+    0.407,
+    0.2798,
+    0.9427,
+    0.3465,
+    0.3229,
+    0.9711,
+    0.3725,
+    0.3494,
+    0.3741
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  },
+  {
+   "t": 40.0,
+   "d_min": 0.40000001368472216,
+   "wall": [
+    0.9106,
+    0.3612,
+    0.2798,
+    0.9427,
+    0.3485,
+    0.3232,
+    0.9711,
+    0.3725,
+    0.3501,
+    0.3744
+   ],
+   "active": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "statuses": [
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal",
+    "optimal"
+   ],
+   "deform": {
+    "active_waypoints": 0,
+    "max_shift": 0.0
+   }
+  }
+ ],
+ "reached": [
+  38.0,
+  40.0,
+  26.8,
+  21.0,
+  37.2,
+  22.0,
+  24.6,
+  29.4,
+  19.8,
+  19.2
+ ]
+}

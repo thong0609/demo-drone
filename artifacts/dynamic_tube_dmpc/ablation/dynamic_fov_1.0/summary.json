@@ -1,0 +1,43 @@
+{
+ "completed": true,
+ "agents": 12,
+ "reached": 12,
+ "t_finish": 57.4,
+ "steps": 287,
+ "simulated_time": 57.4,
+ "d_min_knots": 0.286661585230728,
+ "d_min_continuous": 0.286661585230728,
+ "s_margin_knots": -28.334603692318005,
+ "s_margin_continuous": -28.334603692318005,
+ "min_wall_clearance": -0.056352434169071985,
+ "plans_leaving_tube": 109,
+ "min_agent_obstacle_surface": 1.146323183391221,
+ "min_tube_obstacle_clearance": 0.6409098115411812,
+ "max_speed": 0.9999999991226728,
+ "max_input": 3.000000000000001,
+ "qp_status": {
+  "optimal": 2844,
+  "infeasible": 600
+ },
+ "fallbacks": 600,
+ "qp_solves": 3444,
+ "solve_time": {
+  "mean": 0.010656587456402031,
+  "p95": 0.024050224997699838,
+  "max": 0.2155825999980152
+ },
+ "plan_time": {
+  "mean": 0.011597789808328873,
+  "p95": 0.025357040000744742,
+  "max": 0.22138229999836767
+ },
+ "wall_clock": 49.52553679999983,
+ "scenario": "dynamic",
+ "config": "configs\\experiments\\dynamic_tube_dmpc_dynamic.json",
+ "overrides": [
+  "local_tube.fov=1.0"
+ ],
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.10.0",
+ "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+}

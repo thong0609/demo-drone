@@ -1,0 +1,271 @@
+[
+ {
+  "run": "ablation/dynamic_always",
+  "reached": "8/12",
+  "t_finish": null,
+  "d_min_knots": 0.26446789549265504,
+  "d_min_continuous": 0.26446789549265504,
+  "min_wall_clearance": -2.0270942492302586,
+  "plans_leaving_tube": 239,
+  "min_agent_obstacle_surface": -0.5659822719189147,
+  "infeasible": 2674,
+  "qp_solves": 9000,
+  "solve_mean_ms": 9.770175600006041,
+  "solve_max_ms": 290.93899999861605,
+  "overrides": [
+   "dmpc.activation=always"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_always_no_deformation",
+  "reached": "12/12",
+  "t_finish": 20.8,
+  "d_min_knots": 0.40000000441828987,
+  "d_min_continuous": 0.3970735812858501,
+  "min_wall_clearance": 0.2595909957600817,
+  "plans_leaving_tube": 0,
+  "min_agent_obstacle_surface": -0.6471711574859642,
+  "infeasible": 0,
+  "qp_solves": 1248,
+  "solve_mean_ms": 8.067346073709395,
+  "solve_max_ms": 50.99260000133654,
+  "overrides": [
+   "deformation.enabled=false",
+   "dmpc.activation=always"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_amax_2",
+  "reached": "10/12",
+  "t_finish": null,
+  "d_min_knots": 0.26705234418222534,
+  "d_min_continuous": 0.26705234418222534,
+  "min_wall_clearance": -0.393505467801029,
+  "plans_leaving_tube": 16,
+  "min_agent_obstacle_surface": 0.9527273474587695,
+  "infeasible": 1640,
+  "qp_solves": 9000,
+  "solve_mean_ms": 7.386224244452832,
+  "solve_max_ms": 249.82689999887953,
+  "overrides": [
+   "dmpc.a_max=2.0"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_fov_1.0",
+  "reached": "12/12",
+  "t_finish": 57.4,
+  "d_min_knots": 0.286661585230728,
+  "d_min_continuous": 0.286661585230728,
+  "min_wall_clearance": -0.056352434169071985,
+  "plans_leaving_tube": 109,
+  "min_agent_obstacle_surface": 1.146323183391221,
+  "infeasible": 600,
+  "qp_solves": 3444,
+  "solve_mean_ms": 10.65658745640203,
+  "solve_max_ms": 215.5825999980152,
+  "overrides": [
+   "local_tube.fov=1.0"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_fov_2.5",
+  "reached": "10/12",
+  "t_finish": null,
+  "d_min_knots": 0.2739173452995864,
+  "d_min_continuous": 0.2739173452995864,
+  "min_wall_clearance": -0.26341602206782455,
+  "plans_leaving_tube": 28,
+  "min_agent_obstacle_surface": 1.079661349539418,
+  "infeasible": 1793,
+  "qp_solves": 9000,
+  "solve_mean_ms": 7.5679075333391665,
+  "solve_max_ms": 196.90650000120513,
+  "overrides": [
+   "local_tube.fov=2.5"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_no_deformation",
+  "reached": "10/12",
+  "t_finish": null,
+  "d_min_knots": 0.21057936525110074,
+  "d_min_continuous": 0.21057936525110074,
+  "min_wall_clearance": -0.014911199984349421,
+  "plans_leaving_tube": 4,
+  "min_agent_obstacle_surface": -0.6486945499044859,
+  "infeasible": 3240,
+  "qp_solves": 9000,
+  "solve_mean_ms": 9.623222455553332,
+  "solve_max_ms": 107.48690000036731,
+  "overrides": [
+   "deformation.enabled=false"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_risk_margin_0.1",
+  "reached": "10/12",
+  "t_finish": null,
+  "d_min_knots": 0.23725250583247467,
+  "d_min_continuous": 0.23725250583247467,
+  "min_wall_clearance": -0.7473641665609333,
+  "plans_leaving_tube": 43,
+  "min_agent_obstacle_surface": 0.9371409449038962,
+  "infeasible": 1509,
+  "qp_solves": 9000,
+  "solve_mean_ms": 6.991809277794447,
+  "solve_max_ms": 136.3632000029611,
+  "overrides": [
+   "dmpc.risk_margin=0.1"
+  ]
+ },
+ {
+  "run": "ablation/dynamic_subgoal_offset",
+  "reached": "7/12",
+  "t_finish": null,
+  "d_min_knots": 0.25585333276280325,
+  "d_min_continuous": 0.25585333276280325,
+  "min_wall_clearance": -2.0196159306581416,
+  "plans_leaving_tube": 635,
+  "min_agent_obstacle_surface": -0.337284283083275,
+  "infeasible": 3034,
+  "qp_solves": 9000,
+  "solve_mean_ms": 8.29487894442799,
+  "solve_max_ms": 143.17560000199592,
+  "overrides": [
+   "local_tube.subgoal=offset"
+  ]
+ },
+ {
+  "run": "ablation/static_always",
+  "reached": "10/10",
+  "t_finish": 18.4,
+  "d_min_knots": 0.40003669634934674,
+  "d_min_continuous": 0.3994120306809623,
+  "min_wall_clearance": -0.019014271641459184,
+  "plans_leaving_tube": 44,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 0,
+  "qp_solves": 920,
+  "solve_mean_ms": 8.401634565159286,
+  "solve_max_ms": 47.9760999987775,
+  "overrides": [
+   "dmpc.activation=always"
+  ]
+ },
+ {
+  "run": "ablation/static_amax_2",
+  "reached": "4/10",
+  "t_finish": null,
+  "d_min_knots": 0.23456638878705333,
+  "d_min_continuous": 0.23456638878705333,
+  "min_wall_clearance": 0.15775750053980184,
+  "plans_leaving_tube": 9,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 3506,
+  "qp_solves": 6000,
+  "solve_mean_ms": 10.730654166668197,
+  "solve_max_ms": 197.58849999925587,
+  "overrides": [
+   "dmpc.a_max=2.0"
+  ]
+ },
+ {
+  "run": "ablation/static_fov_1.0",
+  "reached": "10/10",
+  "t_finish": 27.0,
+  "d_min_knots": 0.29431912191003795,
+  "d_min_continuous": 0.2866477087824518,
+  "min_wall_clearance": 0.07165377566874828,
+  "plans_leaving_tube": 12,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 168,
+  "qp_solves": 1350,
+  "solve_mean_ms": 8.786370444434363,
+  "solve_max_ms": 76.88530000086757,
+  "overrides": [
+   "local_tube.fov=1.0"
+  ]
+ },
+ {
+  "run": "ablation/static_fov_2.5",
+  "reached": "10/10",
+  "t_finish": 40.0,
+  "d_min_knots": 0.33794807290150286,
+  "d_min_continuous": 0.33794807290150286,
+  "min_wall_clearance": 0.08172672211488603,
+  "plans_leaving_tube": 23,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 362,
+  "qp_solves": 2000,
+  "solve_mean_ms": 7.93865010004265,
+  "solve_max_ms": 62.70470000163186,
+  "overrides": [
+   "local_tube.fov=2.5"
+  ]
+ },
+ {
+  "run": "ablation/static_risk_margin_0.1",
+  "reached": "10/10",
+  "t_finish": 43.6,
+  "d_min_knots": 0.30717003297710693,
+  "d_min_continuous": 0.30717003297710693,
+  "min_wall_clearance": -0.039539401003656945,
+  "plans_leaving_tube": 35,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 124,
+  "qp_solves": 2180,
+  "solve_mean_ms": 6.918584908263097,
+  "solve_max_ms": 77.8271000017412,
+  "overrides": [
+   "dmpc.risk_margin=0.1"
+  ]
+ },
+ {
+  "run": "ablation/static_subgoal_offset",
+  "reached": "10/10",
+  "t_finish": 19.2,
+  "d_min_knots": 0.33940053414663496,
+  "d_min_continuous": 0.33940053414663496,
+  "min_wall_clearance": -0.026310501330550674,
+  "plans_leaving_tube": 38,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 44,
+  "qp_solves": 960,
+  "solve_mean_ms": 7.419214791646785,
+  "solve_max_ms": 62.89480000123149,
+  "overrides": [
+   "local_tube.subgoal=offset"
+  ]
+ },
+ {
+  "run": "dynamic",
+  "reached": "10/12",
+  "t_finish": null,
+  "d_min_knots": 0.19633569558165095,
+  "d_min_continuous": 0.19633569558165095,
+  "min_wall_clearance": -0.46140270632569597,
+  "plans_leaving_tube": 5,
+  "min_agent_obstacle_surface": 0.9302167842817571,
+  "infeasible": 1672,
+  "qp_solves": 9000,
+  "solve_mean_ms": 8.101839466693894,
+  "solve_max_ms": 114.51110000052722,
+  "overrides": []
+ },
+ {
+  "run": "static",
+  "reached": "10/10",
+  "t_finish": 33.8,
+  "d_min_knots": 0.36685031483243963,
+  "d_min_continuous": 0.3635765253225312,
+  "min_wall_clearance": 0.10779153108523117,
+  "plans_leaving_tube": 7,
+  "min_agent_obstacle_surface": null,
+  "infeasible": 143,
+  "qp_solves": 1690,
+  "solve_mean_ms": 7.018546035502347,
+  "solve_max_ms": 32.53939999922295,
+  "overrides": []
+ }
+]

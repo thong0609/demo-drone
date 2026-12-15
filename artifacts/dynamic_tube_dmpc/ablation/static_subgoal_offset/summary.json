@@ -1,0 +1,43 @@
+{
+ "completed": true,
+ "agents": 10,
+ "reached": 10,
+ "t_finish": 19.2,
+ "steps": 96,
+ "simulated_time": 19.2,
+ "d_min_knots": 0.33940053414663496,
+ "d_min_continuous": 0.33940053414663496,
+ "s_margin_knots": -15.149866463341265,
+ "s_margin_continuous": -15.149866463341265,
+ "min_wall_clearance": -0.026310501330550674,
+ "plans_leaving_tube": 38,
+ "min_agent_obstacle_surface": null,
+ "min_tube_obstacle_clearance": null,
+ "max_speed": 0.9999999992886585,
+ "max_input": 3.0000000000000004,
+ "qp_status": {
+  "optimal": 916,
+  "infeasible": 44
+ },
+ "fallbacks": 44,
+ "qp_solves": 960,
+ "solve_time": {
+  "mean": 0.007419214791646785,
+  "p95": 0.015831425002033935,
+  "max": 0.06289480000123149
+ },
+ "plan_time": {
+  "mean": 0.008067621875034093,
+  "p95": 0.016858980000688455,
+  "max": 0.06541550000110874
+ },
+ "wall_clock": 9.943021099999896,
+ "scenario": "static",
+ "config": "configs\\experiments\\dynamic_tube_dmpc_static.json",
+ "overrides": [
+  "local_tube.subgoal=offset"
+ ],
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.10.0",
+ "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+}

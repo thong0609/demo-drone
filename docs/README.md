@@ -19,6 +19,7 @@ cứu, các phát hiện quan trọng, sở thích làm việc và đường d�
 | Theo dõi vấn đề chưa xử lý và việc để sau | [dynamic_tube/ISSUES.md](dynamic_tube/ISSUES.md) |
 | Xem thí nghiệm outer DMPC | [experiments/dmpc/IMPLEMENTATION.md](experiments/dmpc/IMPLEMENTATION.md) |
 | Xem sửa DMPC v2 và audit | [experiments/dmpc/FIXES.md](experiments/dmpc/FIXES.md), [experiments/dmpc/AUDIT.md](experiments/dmpc/AUDIT.md) |
+| Thử nghiệm bài phụ Dynamic Tube DMPC (Dai et al., 2D) | [experiments/dynamic_tube_dmpc/IMPLEMENTATION.md](experiments/dynamic_tube_dmpc/IMPLEMENTATION.md) |
 | Tra cứu phương pháp liên quan | [research/RELATED_METHODS.md](research/RELATED_METHODS.md) |
 | Đọc lịch sử trao đổi ban đầu | [research/CONVERSATION_CONTEXT.md](research/CONVERSATION_CONTEXT.md) |
 | Hiểu cấu trúc code | [ARCHITECTURE.md](ARCHITECTURE.md) |

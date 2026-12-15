@@ -1,0 +1,113 @@
+{
+ "provenance": "2D adaptation of Dai, Liao, Chen, Drones 2026, 10(3), 177, Section 4.2.1. Paper values: M=10, h=0.2 s, K=15, v_max=1 m/s, a_max=3 m/s^2 (Table 1; text says 2), r'_min=0.4 m, R 0.8-1.2 m, 14 m tube. Waypoints, radius profile, formation, FOV, weights, guide spacing are choices read approximately from Fig. 5 / not published. FOV 1.5 m chosen to match the ~3 m local hulls in Fig. 5.",
+ "scenario": {
+  "agents": 10,
+  "tube": {
+   "control_points": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     1.6
+    ],
+    [
+     4,
+     2.15
+    ],
+    [
+     6,
+     2.0
+    ],
+    [
+     8.5,
+     1.5
+    ],
+    [
+     11,
+     2.0
+    ],
+    [
+     12.8,
+     2.4
+    ],
+    [
+     14,
+     2.0
+    ]
+   ],
+   "waypoint_spacing": 0.25,
+   "radius_profile": [
+    [
+     0.0,
+     1.2
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     1.0,
+     1.2
+    ]
+   ]
+  },
+  "obstacles": [],
+  "formation": {
+   "first_arc": 0.4,
+   "column_spacing": 0.6,
+   "offsets": [
+    -0.6,
+    0.0,
+    0.6
+   ]
+  }
+ },
+ "dmpc": {
+  "h": 0.2,
+  "K": 15,
+  "v_max": 1.0,
+  "a_max": 3.0,
+  "r_min_prime": 0.4,
+  "theta_r": [
+   1.0,
+   1.0
+  ],
+  "limit_mode": "polygon",
+  "polygon_sides": 16,
+  "activation": "risk",
+  "risk_margin": 0.0,
+  "bvc_sign": "corrected",
+  "weights": {
+   "stage": 1.0,
+   "terminal": 10.0,
+   "input": 0.05,
+   "input_change": 0.5
+  },
+  "solver": {
+   "max_iterations": 60,
+   "tolerance": 1e-07
+  }
+ },
+ "local_tube": {
+  "fov": 1.0,
+  "max_vertices": 8,
+  "guide_spacing": 2.0,
+  "switch_radius": 0.8
+ },
+ "deformation": {
+  "enabled": false
+ },
+ "run": {
+  "t_max": 120.0,
+  "goal_tolerance": 0.2,
+  "substeps": 10
+ },
+ "report": {
+  "highlight": [
+   0,
+   9
+  ]
+ }
+}

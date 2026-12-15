@@ -9,6 +9,7 @@ còn lại. Lý thuyết, công thức và kết quả chi tiết nằm trong [P
 |---|---|---|
 | **A. Né vùng quét trong horizon** | Cấm toàn bộ vùng vật cản sẽ đi qua trong một khoảng nhìn trước, rồi tìm tube tránh vùng đó | **Đang thực hiện**: có bản chạy và đánh giá ban đầu |
 | **B. Lập kế hoạch không gian–thời gian** | Xét cả vị trí và thời điểm đi qua; có thể chọn đi trước, đi sau hoặc chờ vật cản | **Chưa bắt đầu** |
+| **E. Thử nghiệm bài phụ Dai et al.** | Tự hiện thực Dynamic Tube DMPC 2D, so với bài | **Đang thực hiện** (từ 2026-12-08) |
 
 **Việc chính tiếp theo: A2 — đánh giá và chọn horizon**, rồi A3 và A4.
 A1 giữ để theo dõi hạn chế của planner nền; không yêu cầu giải quyết toàn bộ
@@ -280,6 +281,42 @@ Nguồn đã tham khảo cho giai đoạn này:
 [EGO-Swarm](https://arxiv.org/abs/2011.04183),
 [Robust MADER](https://arxiv.org/abs/2303.06222).
 
+## E. Thử nghiệm bài phụ Dai et al. — Dynamic Tube DMPC
+
+**Trạng thái: đang làm (bắt đầu 2026-12-08).** Người dùng chốt: làm đủ cả bài (tube
+biến dạng + kích hoạt tránh nhau theo nguy cơ + DMPC), làm 2D trước. Đây là
+adaptation tự hiện thực để kiểm tra bài phụ, không thay bài chính hay hướng A/B.
+Đặc tả, tham số và kết quả: [IMPLEMENTATION.md](../experiments/dynamic_tube_dmpc/IMPLEMENTATION.md).
+
+- [x] **E0. Đặc tả:** đối chiếu (1)–(41), Algorithm 1, §4 với PDF; bảng tham số
+  lấy từ bài / tự chọn / bài lệch nhau; ghi các điểm bài chưa rõ (dấu (25), không
+  có ràng buộc UAV–vật cản, bao lồi tube cong).
+- [x] **E1. Kịch bản 2D:** ca tĩnh 10 UAV/14 m, ca động 12 UAV/19.5 m với 2 vật cản;
+  config `configs/experiments/dynamic_tube_dmpc_{static,dynamic}.json`.
+- [x] **E2. Tube biến dạng (28)–(30):** cập nhật tích lũy, lọc Gaussian cục bộ, giới
+  hạn dịch mỗi bước, hai đầu cố định; có test.
+- [x] **E3. DMPC:** QP (40)–(41) với giới hạn (23), BVC theo nguy cơ (24)–(27), tube
+  (31)–(32); Algorithm 1 đồng bộ; 14 tests đạt.
+- [x] **E4. Chạy và đo:** hai ca, so Bảng 2, đo thêm khoảng cách UAV–vật cản; giữ
+  mọi QP vô nghiệm và lần phanh dự phòng. Kết quả: tĩnh 10/10 nhưng d_min 0.367 m;
+  động 10/12, d_min 0.196 m, hai UAV kẹt. Xem IMPLEMENTATION.md §6.1.
+- [x] **E5. Ablation (đợt 1):** kích hoạt theo nguy cơ / luôn bật / có biên; đích phụ
+  chung / theo vị trí; có/không biến dạng; a_max 2 và 3; FOV 1.0/2.5. Bảng:
+  `artifacts/dynamic_tube_dmpc/comparison.md`, IMPLEMENTATION.md §6.2.
+- [ ] **E5b. Còn thiếu:** nhiều cách xếp ban đầu và kịch bản vật cản (thời điểm,
+  hướng); kiểm tra replay bằng nút Chạy trên trình duyệt; xem lại tham số theo bài
+  nếu tìm được code/tài liệu bổ sung của tác giả.
+- [ ] **E6. Đối chiếu với hướng A** trên cùng cảnh (để sau E4–E5).
+
+**Phát hiện (2026-12-08), trong cấu hình đã chọn:** (1) kích hoạt theo nguy cơ chỉ
+bật BVC khi quỹ đạo dự báo đã dưới r'_min nên QP vô nghiệm thật và d_min < 0.4 m;
+BVC luôn bật thì không. (2) UAV chỉ tránh vật cản nhờ tube biến dạng; tube trượt
+có thể bỏ UAV lại bên ngoài và không có cơ chế cứu. (3) Kết quả nhạy với tham số
+bài không công bố, nên chưa kết luận về phương pháp gốc.
+
+**Xong khi:** có kết quả hai ca có provenance, bảng so với bài, ablation trả lời
+được các khẳng định chính, và giới hạn được ghi rõ.
+
 ## D. Tra cứu mã cũ và bằng chứng
 
 Giữ bảng này để những ghi chú dùng mã DT-xx trước đây không mất ý nghĩa. Không
@@ -326,3 +363,4 @@ Không sửa ngưỡng, clip state hay bỏ run thất bại để làm đẹp k
 | 2026-11-10 | Thu hẹp trọng tâm về vùng quét/horizon: A1 là hạn chế planner nền để sau; làm A2 trước, không quy lỗi implementation thành lỗi bài báo |
 | 2026-11-10 | A2 đã chạy 6 giá trị H, 540 update và 270 replay trong cùng điều kiện; chưa chọn H tối ưu hoặc quy tắc cho mọi môi trường |
 | 2026-11-10 | Giới hạn A3 hiện tại ở báo cáo thông số, giả thiết dự báo và vấn đề độ trễ/tube lúc sử dụng; chưa yêu cầu triển khai có trễ hoặc bay thật |
+| 2026-12-08 | Bắt đầu mục E: tự hiện thực Dynamic Tube DMPC (Dai et al.) 2D; có kết quả E4–E5 đợt 1 |

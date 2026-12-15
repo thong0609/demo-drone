@@ -47,3 +47,23 @@ Công thức là ảnh PNG, ký hiệu gốc giữ trong Notes và `content.json
 chỉnh sửa công thức bằng textbox. Build cần mẫu PPTX nêu trên và các ảnh đã
 trích trong `assets/`; không cần tải lại PDF. Đã kiểm tra bằng LibreOffice;
 chưa kiểm tra bằng Microsoft PowerPoint.
+
+## Bản thực nghiệm (2026-12-08) — chỉ kịch bản động
+
+- [PowerPoint](Project-III-Dynamic-Tube-DMPC-thuc-nghiem.pptx): 16 trang (mở đầu, bìa,
+  14 trang nội dung; 4 trang lý thuyết, 10 trang thực nghiệm). Bản cũ ở trên giữ nguyên.
+- Mạch: bài toán → mỗi chu kỳ UAV làm 4 việc → phần 1 (tube cong ra, bao lồi) → phần 2
+  (bật tránh nhau theo nguy cơ, QP) → cách làm thực nghiệm (theo bài / tự
+  chọn) → kịch bản động → tube né vật cản → diễn biến → so với Bảng 2 → ba phát hiện
+  → ablation → kết luận. **Không có kịch bản tĩnh.**
+- Build trên Windows (font Arial/Cambria; tự chuyển sang font Linux nếu có):
+  `python -X utf8 presentations/project3_dynamic_tube_dmpc/build_deck_experiment.py`.
+  Nội dung: `deck_content_experiment.py`; ghi chú: `speaker_notes_experiment.md`;
+  manifest: `content_experiment.json`; ảnh xem trước: `preview_experiment/`.
+- Hình thực nghiệm lấy từ `docs/experiments/dynamic_tube_dmpc/figures/`;
+  `assets/dyn_2_sequence_grid.png` là `dyn_2_sequence.png` xếp lại 2 cột;
+  `assets/figure4b_local_tube.png` là phần (b) cắt từ `figure4_local_tube.png`.
+- Số liệu: `artifacts/dynamic_tube_dmpc/dynamic/summary.json` và `comparison.md`.
+- Chỉ kiểm bằng ảnh xem trước của builder (PIL) và python-pptx; chưa mở bằng
+  PowerPoint hay LibreOffice.
+- [Hướng dẫn thuyết trình](HUONG_DAN_THUYET_TRINH.md): giải thích từng trang, lời nói mẫu và câu hỏi hay gặp.

@@ -24,6 +24,10 @@ kết quả sẽ giữ nguyên khi code/config thay đổi.
 - Điều chỉnh phạm vi mới nhất: A1 là hạn chế chất lượng của planner nền, tạm
   hoãn cải tiến tổng quát. Trọng tâm tiếp theo là A2 → A3 → A4. Giữ kiểm tra
   hình học và ghi nhận lỗi nền; không quy lỗi implementation thành lỗi bài báo.
+- 2026-12-08: người dùng chọn thử nghiệm bài phụ Dai et al. (Dynamic Tube DMPC),
+  làm đủ cả bài, 2D trước. Theo dõi ở mục E trong ISSUES.md; đặc tả, tham số và kết
+  quả ở `docs/experiments/dynamic_tube_dmpc/IMPLEMENTATION.md`. Module này dùng
+  numpy/scipy. Đây là adaptation, không phải tái hiện chính xác.
 - A3 hiện chỉ cần báo cáo điều kiện tính toán, giả thiết dự báo và hạn chế về
   độ trễ/tính hợp lệ của tube lúc dùng. Chưa yêu cầu scheduler có trễ, hard timeout
   hay bay thật. Không tự mở rộng nghiên cứu thành triển khai toàn hệ thống.

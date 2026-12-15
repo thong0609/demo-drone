@@ -1,0 +1,43 @@
+{
+ "completed": true,
+ "agents": 12,
+ "reached": 12,
+ "t_finish": 20.8,
+ "steps": 104,
+ "simulated_time": 20.8,
+ "d_min_knots": 0.40000000441828987,
+ "d_min_continuous": 0.3970735812858501,
+ "s_margin_knots": 1.1045724612746e-06,
+ "s_margin_continuous": -0.7316046785374869,
+ "min_wall_clearance": 0.2595909957600817,
+ "plans_leaving_tube": 0,
+ "min_agent_obstacle_surface": -0.6471711574859642,
+ "min_tube_obstacle_clearance": -1.4500000000000002,
+ "max_speed": 0.9999999922798173,
+ "max_input": 1.696744150771917,
+ "qp_status": {
+  "optimal": 1248
+ },
+ "fallbacks": 0,
+ "qp_solves": 1248,
+ "solve_time": {
+  "mean": 0.008067346073709394,
+  "p95": 0.013959059998887807,
+  "max": 0.05099260000133654
+ },
+ "plan_time": {
+  "mean": 0.012919103445524226,
+  "p95": 0.01961197500004346,
+  "max": 0.05785950000063167
+ },
+ "wall_clock": 19.06215499999962,
+ "scenario": "dynamic",
+ "config": "configs\\experiments\\dynamic_tube_dmpc_dynamic.json",
+ "overrides": [
+  "deformation.enabled=false",
+  "dmpc.activation=always"
+ ],
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.10.0",
+ "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+}
