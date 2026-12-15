@@ -192,7 +192,7 @@ def run(config, record_every=1, progress=None):
                 step_pairs.extend((i, j, f, a, sc) for j, f, a, sc in planner.pair_log)
             solve_times.append(info['solve_time'])
             plan_times.append(info['assembly_time'] + info['solve_time'])
-            ok = U is not None and info['status'] in ('optimal', 'relaxed')
+            ok = U is not None and info['status'] in ('optimal', 'kept', 'relaxed')
             if ok:
                 plans[i] = (x[i].copy(), U)
                 P, _ = planner.predict(x[i], U)

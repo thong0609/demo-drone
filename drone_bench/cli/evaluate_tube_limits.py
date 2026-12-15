@@ -69,6 +69,19 @@ DETOUR_RUNS = [(sc, 'learned', 'none+obsqp+soft+prio+detour')
 SWAP_RUNS = [(sc, 'learned', 'none+obsqp+soft+prio+swap')
              for sc in ('test_paper', 'test_fast', 'speed_0.5', 'speed_0.6', 'speed_0.8')]
 
+# Suite 'sigma' (E8e): smaller BVC slack cap in the priority fallback.
+SIGMA_RUNS = [(sc, 'learned', f'none+obsqp+soft+prio{m}+swap')
+              for sc in ('test_fast', 'speed_0.6', 'speed_0.8') for m in ('0.1', '0.2')]
+
+# Suite 'keep' (E8e lần 2): stage 2 keeps every BVC no looser than the own APT before slack.
+KEEP_RUNS = [(sc, 'learned', 'none+obsqp+soft+priokeep+swap')
+             for sc in ('test_paper', 'test_fast', 'speed_0.5', 'speed_0.6', 'speed_0.8')]
+
+# Suite 'early' (E8e lần 3): earlier BVC activation now that infeasibility has a fallback.
+EARLY_RUNS = [(sc, pol, 'none+obsqp+soft+prio+swap')
+              for sc in ('test_paper', 'test_fast', 'speed_0.5', 'speed_0.6', 'speed_0.8')
+              for pol in ('always', 'margin_0.2')]
+
 
 def scenario(name):
     """test_* from learn_bvc_activation; speed_<v>: paper paths at v m/s (same start and stop
@@ -106,8 +119,15 @@ def job(args):
         config['dmpc'].update(OBSTACLE_QP)
     if 'soft' in extra:
         config['dmpc'].update(SOFT)
-    if 'prio' in extra:
-        config['dmpc'].update(PRIORITY)
+    for token in extra:
+        if token.startswith('prio'):                        # 'prio' or 'prio<max slack>', e.g. prio0.1
+            config['dmpc'].update(copy.deepcopy(PRIORITY))
+            rest = token[4:]
+            if rest.startswith('keep'):                     # 'priokeep': stage 2 "not closer than APT" first
+                config['dmpc']['priority_fallback']['keep_apt'] = True
+                rest = rest[4:]
+            if rest:
+                config['dmpc']['priority_fallback']['max'] = float(rest)
     if 'detour' in extra:
         config['deadlock'] = DEADLOCK
     if 'swap' in extra:
@@ -126,9 +146,9 @@ def write(path, obj):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('--workers', type=int, default=13)
-    parser.add_argument('--suite', choices=['main', 'sweep', 'obstacle', 'soft', 'priority', 'detour', 'swap'], default='main')
+    parser.add_argument('--suite', choices=['main', 'sweep', 'obstacle', 'soft', 'priority', 'detour', 'swap', 'sigma', 'keep', 'early'], default='main')
     args = parser.parse_args(argv)
-    runs = dict(main=RUNS, sweep=SWEEP, obstacle=OBSTACLE, soft=SOFT_RUNS, priority=PRIORITY_RUNS, detour=DETOUR_RUNS, swap=SWAP_RUNS)[args.suite]
+    runs = dict(main=RUNS, sweep=SWEEP, obstacle=OBSTACLE, soft=SOFT_RUNS, priority=PRIORITY_RUNS, detour=DETOUR_RUNS, swap=SWAP_RUNS, sigma=SIGMA_RUNS, keep=KEEP_RUNS, early=EARLY_RUNS)[args.suite]
     out = OUT if args.suite == 'main' else OUT / args.suite
     model = json.loads(MODEL.read_text(encoding='utf-8'))
     sources = ['drone_bench/algorithms/dynamic_tube_dmpc/' + n for n in ('dmpc.py', 'simulation.py', 'tube.py')] + [

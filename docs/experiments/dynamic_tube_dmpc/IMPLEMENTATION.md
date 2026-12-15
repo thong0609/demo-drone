@@ -485,3 +485,41 @@ chạy (§8.3: 15–2170). Số bài `relaxed` ở lần 5: 11 / 88 / 45 / 364 /
 4. **Giá phải trả còn lại:** ở 0.4–0.8 m/s, d_min UAV–UAV 0.16–0.33 m < r'_min = 0.4 m.
    Do BVC bị nới (σ_B tới 0.4 m) khi vật cản dồn đàn. Ở 0.3 m/s vẫn giữ 0.400 m.
    Không được coi là an toàn bầy đàn khi d_min < r'_min.
+
+### 8.5. Thử giữ d_min ≥ 0.4 m khi vật cản nhanh (E8e, 2026-12-15) — chưa đạt
+
+Nền: §8.4 lần 5 (`none+obsqp+soft+prio+swap`, bản học). Lệnh `--suite sigma | keep | early`.
+Kết quả `tube_limits/sigma/`, `tube_limits/keep/`, `tube_limits/early/`.
+
+- **Lần 1, siết σ_B tối đa 0.1 / 0.2 m (`sigma`):** d_min **tệ hơn**: 0.6 m/s 0.033 / 0.023,
+  0.8 m/s 0.010 / 0.029 (σ_B = 0.4: 0.164, 0.185). Chẩn đoán: d_min tụt khi 8 UAV cùng
+  `relaxed` nhiều chu kỳ liền; nới nhỏ mỗi chu kỳ vẫn cộng dồn.
+- **Lần 2, tầng "không gần hơn APT" (`priokeep`):** trước khi nới σ_B, giải với nửa mặt
+  phẳng BVC dời về APT của chính mình (APT luôn thỏa, nên khó vô nghiệm). Bản đầu chỉ cho
+  cặp đã bật BVC; bản sau (artifact hiện tại) cho mọi cặp trong 1.5 m, mọi k. Kiểm tra
+  trực tiếp: cặp cùng `kept` không vi phạm. Nhưng d_min vẫn tụt vì tầng này **giữ** khoảng
+  cách nhỏ có sẵn trong đuôi APT, do QP thường lập khi cặp chưa bật BVC.
+
+  | Kịch bản | lần 5 §8.4 | keep bản đầu (không lưu artifact) | keep bản sau |
+  |---|---|---|---|
+  | bài báo | 31.6 s, 0.400 | **24.0 s, 0.400** | 24.4 s, 0.400 |
+  | 0.4 m/s | 36.8 s, 0.303 | 39.4 s, 0.173 | 56.6 s, 0.150 |
+  | 0.5 m/s | 40.0 s, 0.330 | 37.4 s, 0.281 | 44.6 s, 0.227 |
+  | 0.6 m/s | 55.8 s, 0.164 | 57.4 s, 0.106 | 46.6 s, 0.095 |
+  | 0.8 m/s | 64.4 s, 0.185 | 41.4 s, 0.064 | 51.2 s, 0.050 |
+
+- **Lần 3, bật BVC sớm hơn (`early`), có tầng dự phòng:** mọi chạy 12/12, không chạm vật cản.
+
+  | Kịch bản | học (§8.4) | margin 0.2 | always |
+  |---|---|---|---|
+  | bài báo | 31.6 s, 0.400 | 33.4 s, 0.393 | 33.0 s, 0.400 |
+  | 0.4 m/s | 36.8 s, 0.303 | 73.4 s, 0.260 | 32.8 s, **0.397** |
+  | 0.5 m/s | 40.0 s, 0.330 | 42.8 s, **0.393** | 46.2 s, 0.044 |
+  | 0.6 m/s | 55.8 s, 0.164 | 35.8 s, **0.340** | 50.4 s, 0.139 |
+  | 0.8 m/s | 64.4 s, 0.185 | 43.2 s, 0.288 | 52.4 s, **0.381** |
+
+**Nhận xét.** Không có bản nào thắng ổn định. d_min ở vật cản nhanh nhảy 0.04–0.40 m giữa
+các bản gần giống nhau (ví dụ always: 0.397 ở 0.4 m/s nhưng 0.044 ở 0.5 m/s). Nghĩa là
+**một seed mỗi kịch bản không đủ** để kết luận về d_min; cần chạy nhiều seed (lệch thời
+điểm/vị trí vật cản) rồi so trung vị và tỉ lệ chạy có d_min < 0.4 m. margin 0.2 có vẻ cân
+bằng nhất (d_min ≥ 0.26 ở mọi tốc độ) nhưng chưa đủ bằng chứng. Mặc định vẫn là lần 5 §8.4.

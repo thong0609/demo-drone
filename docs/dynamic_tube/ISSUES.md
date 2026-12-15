@@ -339,6 +339,10 @@ adaptation tự hiện thực để kiểm tra bài phụ, không thay bài chí
   - [x] Lần 5 (2026-12-15): đổi đích với UAV đã đỗ chắn đường. **12/12 ở 0.3–0.8 m/s**, không
     chạm vật cản. Đổi bài toán (đích hoán đổi được). IMPLEMENTATION.md §8.4.
   - [ ] Còn lại: d_min UAV–UAV 0.16–0.33 m < 0.4 m ở 0.4–0.8 m/s do BVC bị nới.
+- [ ] **E8e. Giữ d_min ≥ 0.4 m khi vật cản nhanh (chưa đạt, 2026-12-15):** đã thử siết σ_B
+  (tệ hơn), tầng "không gần hơn APT" (bài báo nhanh nhất 24 s nhưng vật cản nhanh tệ hơn),
+  bật BVC sớm (không ổn định: 0.04–0.40 m). Bước tiếp: chạy nhiều seed cho từng bản trước
+  khi chọn. IMPLEMENTATION.md §8.5.
 - [ ] **E8d. Sau đó:** AI v2 có đặc trưng tube; RL chọn tham số có lớp an toàn QP.
 
 **Phát hiện (2026-12-08), trong cấu hình đã chọn:** (1) kích hoạt theo nguy cơ chỉ
@@ -403,3 +407,4 @@ Không sửa ngưỡng, clip state hay bỏ run thất bại để làm đẹp k
 | 2026-12-15 | E8c lần 1: ràng buộc UAV–vật cản trong QP; có lợi ở 0.3 m/s, chưa đạt ở 0.4–0.5 m/s |
 | 2026-12-15 | E8c lần 2: tube mềm + né; hết chạm vật cản tới 0.8 m/s, nhưng d_min UAV–UAV tụt ở ≥ 0.4 m/s |
 | 2026-12-15 | E8c lần 3–5: ưu tiên ràng buộc + đổi đích; 12/12 ở 0.3–0.8 m/s, không chạm vật cản; d_min < 0.4 m ở ≥ 0.4 m/s; đi vòng phải thất bại |
+| 2026-12-15 | E8e: 3 cách giữ d_min ≥ 0.4 m ở vật cản nhanh đều chưa ổn định; cần nhiều seed |

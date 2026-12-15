@@ -147,6 +147,7 @@ class AgentPlanner:
         tube_bounds = (hull_offsets[None, :] - base @ hull_normals.T).reshape(-1)
         rows.append(tube_rows); bounds.append(tube_bounds)
         active = []
+        keep_rows, keep_bounds = [], []   # E8e: every pair within range, every k, "not closer than own APT"
         scoring = self.log_pairs or self.activation == 'learned'
         if scoring:
             self.pair_log = []
@@ -155,6 +156,12 @@ class AgentPlanner:
             crowd = sum(1 for v in near.values() if v < 1.0)
             speed = float(np.linalg.norm(x[2:]))
         for j, apt in neighbour_apts.items():
+            if self.priority and self.priority.get('keep_apt') and \
+                    np.linalg.norm(own_apt - apt, axis=1).min() < self.priority.get('keep_range', PAIR_RANGE):
+                for k in range(K):
+                    a, bound = bvc_halfplane(own_apt[k], apt[k], self.r_min_prime, self.theta_inv, self.bvc_sign)
+                    keep_rows.append((a @ Bp[k])[None, :])
+                    keep_bounds.append(np.array([max(bound, a @ own_apt[k] + 1e-6) - a @ base[k]]))
             k_risk = 0 if self.activation == 'always' else risk_activation(
                 own_apt, apt, self.r_min_prime, self.theta_inv, self.risk_margin)
             if scoring and near[j] < PAIR_RANGE:
@@ -186,6 +193,14 @@ class AgentPlanner:
         self.last_problem = (A, bvec)
         assembled = time.perf_counter()
         U, info, slacks = self._solve(gradient, rows, bounds, groups)
+        if U is None and self.priority and bvc_end > 3 and self.priority.get('keep_apt'):
+            # stage 2: each BVC row only forbids getting closer than the own APT (which satisfies it)
+            tube_group = [('tube', [2], self.soft or dict(rho_quad=1e3, rho_lin=1e2, max=1.0))]
+            U2, info2, slacks2 = self._solve(gradient, rows[:3] + keep_rows + rows[bvc_end:],
+                                             bounds[:3] + keep_bounds + bounds[bvc_end:], tube_group)
+            if U2 is not None:
+                U, info, slacks = U2, info2, slacks2
+                info['status'] = 'kept'
         if U is None and self.priority and bvc_end > 3:
             # E8c-3 priority fallback: obstacle and limits hard, BVC soft (heavy), tube soft (lighter)
             tube_group = [('tube', [2], self.soft or dict(rho_quad=1e3, rho_lin=1e2, max=1.0))]
